@@ -1,871 +1,1077 @@
 <!DOCTYPE html>
-
-<html data-theme="dark" lang="en">
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="dark light" name="color-scheme"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
 <title>Chance Cummings | IT Field Technician &amp; Cybersecurity</title>
-<meta content="IT Field Service Technician (CTG) @ VUMC · CompTIA A+ &amp; Network+ · Dark Fire Security · Security+ in progress · Nashville, TN" name="description"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<meta name="description" content="IT Field Service Technician (CTG) at Vanderbilt University Medical Center. 100+ clinical endpoints deployed, 7+ hospital go-lives. CompTIA A+ and Network+, Security+ in progress. Founder of Dark Fire Security. Nashville, TN.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Chance Cummings | IT Field Technician &amp; Cybersecurity">
+<meta property="og:description" content="Healthcare enterprise IT at VUMC, 12+ security tools shipped, moving into cyber defense. Nashville, TN.">
+<meta property="og:url" content="https://chancecummings.com">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://chancecummings.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+(function(){var t;try{t=localStorage.getItem('portfolio-theme')}catch(e){}
+if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}
+document.documentElement.dataset.theme=t;document.documentElement.classList.add('js');})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Chance Cummings","jobTitle":"IT Field Service Technician","worksFor":{"@type":"Organization","name":"Vanderbilt University Medical Center (via CTG)"},"address":{"@type":"PostalAddress","addressLocality":"Nashville","addressRegion":"TN"},"url":"https://chancecummings.com","sameAs":["https://github.com/jazzy216","https://linkedin.com/in/chance-cummings","https://darkfiresecurity.com"]}
+</script>
 <style>
-:root {
---bg:#0d0f12;--bg2:#111318;--bg3:#181b22;--surface:#1c2029;
---border:#252930;--border2:#2e3340;--accent:#e8622a;--accent2:#f07a42;
---muted:#4a5060;--muted2:#6b7280;--text:#e4e6eb;--text2:#9ca3af;
---text3:#6b7280;--green:#22c55e;--amber:#f59e0b;
---font:'Geist',system-ui,sans-serif;--mono:'Geist Mono','Menlo',monospace;
---radius:10px;--radius-lg:16px;--ease:cubic-bezier(0.16,1,0.3,1);--t300:0.3s var(--ease);
+:root{
+  --bg:#0f1012;--bg-2:#141518;--bg-3:#1a1c20;--line:#26282d;--line-2:#363940;
+  --text:#ededec;--text-2:#b9bbbf;--text-3:#8d9097;
+  --accent:#ee8a4f;--accent-soft:rgba(238,138,79,.1);--accent-line:rgba(238,138,79,.32);--on-accent:#1b1008;
+  --ok:#8fc57a;--ok-soft:rgba(143,197,122,.1);
+  --control:#62656d;--warn:#e5b45a;
+  --font:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'Geist Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+  --r:12px;--r-lg:18px;--ease:cubic-bezier(.16,1,.3,1);
+  --max:1200px;--nav:68px;
 }
-[data-theme="light"]{--bg:#f8f9fa;--bg2:#f1f3f5;--bg3:#e9ecef;--surface:#fff;--border:#dee2e6;--border2:#ced4da;--muted:#868e96;--muted2:#6c757d;--text:#212529;--text2:#495057;--text3:#868e96;}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;font-size:16px;}
-body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
-a{color:inherit;text-decoration:none;}ul{list-style:none;}img{display:block;max-width:100%;}
-body::after{content:'';position:fixed;inset:0;z-index:999;pointer-events:none;opacity:.022;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:192px;}
+[data-theme="light"]{
+  --bg:#f7f6f3;--bg-2:#efede8;--bg-3:#e6e4de;--line:#dad7cf;--line-2:#c4c1b8;
+  --text:#1b1c1e;--text-2:#45474c;--text-3:#62656b;
+  --accent:#a3461a;--accent-soft:rgba(163,70,26,.08);--accent-line:rgba(163,70,26,.32);--on-accent:#fff;
+  --ok:#376b23;--ok-soft:rgba(55,107,35,.09);
+  --control:#87847b;--warn:#8a5a00;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);font-size:16px;line-height:1.65;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--accent);color:var(--on-accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+section[id]{scroll-margin-top:calc(var(--nav) + 16px)}
+.container{max-width:var(--max);margin:0 auto;padding:0 32px}
+.mono{font-family:var(--mono)}
+.skip{position:fixed;left:16px;top:-60px;z-index:200;background:var(--text);color:var(--bg);padding:10px 14px;border-radius:8px;font-weight:600}
+.skip:focus{top:12px}
+.progress{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--accent);z-index:120}
+
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 2rem;height:58px;background:rgba(13,15,18,.88);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--border);}
-.nav-logo{font-family:var(--mono);font-size:.82rem;font-weight:500;color:var(--accent);letter-spacing:.04em;}
-.nav-links{display:flex;gap:.25rem;align-items:center;}
-.nav-links a{font-size:.76rem;font-weight:500;color:var(--text3);padding:.32rem .7rem;border-radius:6px;transition:color var(--t300),background var(--t300);letter-spacing:.02em;}
-.nav-links a:hover{color:var(--text);background:var(--surface);}
-.nav-right{display:flex;align-items:center;gap:.75rem;}
-.theme-toggle{background:var(--surface);border:1px solid var(--border);color:var(--text2);cursor:pointer;border-radius:7px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;transition:all var(--t300);font-size:.85rem;}
-.theme-toggle:hover{border-color:var(--accent);color:var(--accent);}
-.nav-cta{font-size:.78rem;font-weight:600;padding:.35rem 1rem;border-radius:7px;background:var(--accent);color:#fff;letter-spacing:.02em;transition:opacity var(--t300),transform var(--t300);}
-.nav-cta:hover{opacity:.88;transform:translateY(-1px);}
-.hamburger{display:none;flex-direction:column;gap:4px;background:none;border:none;cursor:pointer;padding:4px;}
-.hamburger span{display:block;width:20px;height:2px;background:var(--text2);border-radius:2px;transition:all .3s;}
-.mobile-menu{display:none;position:fixed;top:58px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--border);z-index:99;padding:1rem 1.5rem;flex-direction:column;gap:.25rem;}
-.mobile-menu.open{display:flex;}
-.mobile-menu a{font-size:.88rem;font-weight:500;color:var(--text2);padding:.6rem .75rem;border-radius:7px;transition:all var(--t300);}
-.mobile-menu a:hover{color:var(--text);background:var(--surface);}
+.nav{position:fixed;inset:0 0 auto;height:var(--nav);z-index:100;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px) saturate(150%);-webkit-backdrop-filter:blur(14px) saturate(150%);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-bottom-color:var(--line)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:0 32px;height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:-.01em}
+.brand-mark{width:32px;height:32px;border-radius:8px;border:1px solid var(--accent-line);background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font:500 13px var(--mono)}
+.nav-links{display:flex;gap:2px}
+.nav-links a{font-size:14px;color:var(--text-2);padding:8px 12px;border-radius:8px;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--text);background:var(--bg-3)}
+.nav-links a[aria-current]{color:var(--text);background:var(--bg-3)}
+.nav-right{display:flex;align-items:center;gap:8px}
+.icon-btn{width:44px;height:44px;border-radius:10px;border:1px solid var(--control);display:grid;place-items:center;color:var(--text-2);transition:border-color .2s,color .2s}
+.icon-btn:hover{border-color:var(--line-2);color:var(--text)}
+.icon-btn svg{width:17px;height:17px}
+.menu-btn{display:none}
+.mobile-menu{position:fixed;top:var(--nav);left:0;right:0;z-index:99;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px 20px;display:none;flex-direction:column}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:14px 4px;font-size:17px;border-bottom:1px solid var(--line);color:var(--text-2)}
+.mobile-menu a:last-child{border:0}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 20px;border-radius:10px;font-size:15px;font-weight:600;transition:transform .2s var(--ease),background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn svg{width:16px;height:16px;flex-shrink:0}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-primary:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.btn-ghost{border:1px solid var(--control);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.btn-sm{height:44px;padding:0 16px;font-size:14.5px;border-radius:10px}
+
+/* SECTION HEADINGS */
+section{padding:104px 0}
+.eyebrow{display:flex;align-items:center;gap:10px;font:500 12.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.eyebrow::before{content:'';width:20px;height:1px;background:currentColor}
+.h2{font-size:clamp(30px,4vw,44px);font-weight:600;letter-spacing:-.035em;line-height:1.1;max-width:20ch}
+.lede{font-size:17px;color:var(--text-2);max-width:62ch;margin-top:14px}
+.sec-head{margin-bottom:48px}
+.alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
 /* HERO */
-.hero{min-height:100dvh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 4rem;max-width:1400px;margin:0 auto;gap:4rem;padding-top:58px;}
-.hero-left{padding-top:2rem;}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.72rem;font-weight:500;color:var(--accent);background:rgba(232,98,42,.08);border:1px solid rgba(232,98,42,.2);border-radius:100px;padding:.3rem .85rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:1.75rem;}
-.status-dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulse 2s ease-in-out infinite;}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.5;transform:scale(.8);}}
-.hero-name{font-size:clamp(2.8rem,5vw,4.2rem);font-weight:700;letter-spacing:-.03em;line-height:1.05;color:var(--text);margin-bottom:1rem;}
-.hero-name span{color:var(--accent);}
-.hero-title{font-size:1.05rem;font-weight:500;color:var(--text2);margin-bottom:1.5rem;line-height:1.5;}
-.hero-title strong{color:var(--text);font-weight:600;}
-.hero-desc{font-size:.92rem;color:var(--text3);line-height:1.75;max-width:52ch;margin-bottom:2.25rem;}
-.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:2.5rem;}
-.btn-primary{display:inline-flex;align-items:center;gap:.5rem;font-size:.84rem;font-weight:600;padding:.65rem 1.4rem;border-radius:8px;background:var(--accent);color:#fff;transition:all var(--t300);border:none;cursor:pointer;letter-spacing:.02em;}
-.btn-primary:hover{opacity:.88;transform:translateY(-1px);}
-.btn-primary:active{transform:translateY(0) scale(.98);}
-.btn-ghost{display:inline-flex;align-items:center;gap:.5rem;font-size:.84rem;font-weight:600;padding:.65rem 1.4rem;border-radius:8px;background:transparent;color:var(--text2);border:1px solid var(--border2);transition:all var(--t300);cursor:pointer;letter-spacing:.02em;}
-.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px);}
-.btn-ghost:active{transform:translateY(0) scale(.98);}
-.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;}
-.badge{font-family:var(--mono);font-size:.68rem;font-weight:500;padding:.3rem .7rem;border-radius:6px;background:var(--surface);border:1px solid var(--border);color:var(--text2);letter-spacing:.04em;}
-.badge.active{border-color:rgba(34,197,94,.3);color:var(--green);background:rgba(34,197,94,.05);}
-.badge.progress{border-color:rgba(245,158,11,.3);color:var(--amber);background:rgba(245,158,11,.05);}
-.hero-right{position:relative;}
-.terminal{background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;box-shadow:0 32px 64px -16px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.04);}
-.terminal-bar{display:flex;align-items:center;gap:.5rem;padding:.85rem 1.1rem;background:var(--surface);border-bottom:1px solid var(--border);}
-.dot{width:11px;height:11px;border-radius:50%;}
-.dot-red{background:#ff5f57;}.dot-amber{background:#ffbd2e;}.dot-green{background:#28c840;}
-.terminal-label{font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-left:.25rem;}
-.terminal-body{padding:1.4rem 1.4rem 1.6rem;font-family:var(--mono);font-size:.76rem;line-height:1.9;}
-.t-prompt{color:var(--accent);}.t-cmd{color:var(--text2);}.t-key{color:#7dd3fc;}
-.t-arrow{color:var(--muted);margin:0 .5rem;}.t-val{color:var(--text);}.t-green{color:var(--green);}.t-amber{color:var(--amber);}
-.t-cursor{display:inline-block;width:8px;height:1em;background:var(--accent);vertical-align:text-bottom;animation:blink 1.1s step-end infinite;}
-@keyframes blink{0%,100%{opacity:1;}50%{opacity:0;}}
-/* SECTIONS */
-section{padding:5rem 0;}
-.container{max-width:1200px;margin:0 auto;padding:0 2rem;}
-.section-tag{font-family:var(--mono);font-size:.68rem;font-weight:500;color:var(--accent);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.6rem;}
-.section-title{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;letter-spacing:-.025em;color:var(--text);margin-bottom:.6rem;line-height:1.15;}
-.section-sub{font-size:.92rem;color:var(--text3);max-width:55ch;line-height:1.7;margin-bottom:3rem;}
-.divider{border:none;border-top:1px solid var(--border);margin:0;}
+.hero{position:relative;isolation:isolate;padding:calc(var(--nav) + 72px) 0 72px;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.45;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 75% 35%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse 70% 60% at 75% 35%,#000 10%,transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:64px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 12px;border:1px solid var(--line);border-radius:100px;background:var(--bg-2);font-size:14px;color:var(--text-2);margin-bottom:28px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 var(--ok);animation:ping 2.4s var(--ease) infinite;flex-shrink:0}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 55%,transparent)}80%,100%{box-shadow:0 0 0 8px transparent}}
+.hero h1{font-size:clamp(46px,6.4vw,80px);font-weight:600;letter-spacing:-.055em;line-height:.98;margin-bottom:24px}
+.hero h1 span{color:var(--accent)}
+.hero-pitch{font-size:clamp(19px,2vw,23px);line-height:1.45;letter-spacing:-.015em;color:var(--text);max-width:30ch;margin-bottom:16px;font-weight:500}
+.hero-sub{font-size:16.5px;color:var(--text-2);max-width:54ch;margin-bottom:32px}
+.hero-sub strong{color:var(--text);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.target{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--text-3)}
+.target b{font-weight:500;color:var(--text-2);margin-right:4px}
+.chip{font-size:13.5px;padding:5px 11px;border-radius:7px;border:1px solid var(--line);color:var(--text-2);background:var(--bg-2)}
+
+.snapshot{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+[data-theme="light"] .snapshot{box-shadow:0 30px 60px -34px rgba(60,40,20,.25)}
+.snap-head{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line);font:500 12.5px var(--mono);letter-spacing:.06em;color:var(--text-3);text-transform:uppercase}
+.snap-head span:last-child{color:var(--ok);display:flex;align-items:center;gap:8px}
+.snap-rows{padding:6px 22px}
+.snap-row{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.snap-row:last-child{border:0}
+.snap-row dt{font:500 12.5px/1.9 var(--mono);color:var(--text-3);text-transform:uppercase;letter-spacing:.05em}
+.snap-row dd{color:var(--text)}
+.snap-row dd small{display:block;font-size:13.5px;color:var(--text-3)}
+.pill-ok,.pill-wip{display:inline-block;font:500 12px var(--mono);padding:2px 8px;border-radius:5px;margin:2px 4px 2px 0}
+.pill-ok{color:var(--ok);background:var(--ok-soft)}
+.pill-wip{color:var(--accent);background:var(--accent-soft)}
+.snap-foot{display:flex;gap:10px;padding:16px 22px;border-top:1px solid var(--line);background:var(--bg-3)}
+.snap-foot .btn{flex:1}
+
+/* PROOF STRIP */
+.proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}
+.proof-grid{display:grid;grid-template-columns:repeat(5,1fr)}
+.proof-item{padding:30px 24px;border-right:1px solid var(--line)}
+.proof-item:first-child{padding-left:0}
+.proof-item:last-child{border-right:0}
+.proof-num{font-size:40px;font-weight:600;letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
+.proof-num em{font-style:normal;color:var(--accent)}
+.proof-label{margin-top:10px;font-size:14px;color:var(--text-2);line-height:1.4}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:start}
+.why-list{border-top:1px solid var(--line)}
+.why-item{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:28px 0;border-bottom:1px solid var(--line)}
+.why-num{font:500 13px var(--mono);color:var(--accent);padding-top:5px}
+.why-item h3{font-size:21px;font-weight:600;letter-spacing:-.02em;margin-bottom:8px}
+.why-item p{color:var(--text-2);font-size:16px}
+
 /* EXPERIENCE */
-.exp-list{display:flex;flex-direction:column;gap:0;}
-.exp-item{display:grid;grid-template-columns:190px 1fr;gap:2rem;padding:2.5rem 0;border-bottom:1px solid var(--border);}
-.exp-item:last-child{border-bottom:none;}
-.exp-num{font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.1em;margin-bottom:.35rem;}
-.exp-period{font-family:var(--mono);font-size:.72rem;color:var(--text3);margin-bottom:.35rem;}
-.exp-location{font-size:.72rem;color:var(--muted);}
-.exp-role{font-size:1.05rem;font-weight:600;color:var(--text);margin-bottom:.2rem;}
-.exp-company{font-size:.88rem;font-weight:500;color:var(--accent);margin-bottom:.25rem;}
-.exp-subtitle{font-size:.76rem;color:var(--muted2);font-family:var(--mono);margin-bottom:1rem;letter-spacing:.03em;}
-.exp-bullets{display:flex;flex-direction:column;gap:.45rem;}
-.exp-bullets li{font-size:.86rem;color:var(--text2);line-height:1.65;padding-left:1.2rem;position:relative;}
-.exp-bullets li::before{content:'—';position:absolute;left:0;color:var(--muted);font-size:.7rem;top:.3em;}
-.exp-bullets li strong{color:var(--text);font-weight:600;}
-.exp-bullets li.highlight{background:rgba(232,98,42,.06);border:1px solid rgba(232,98,42,.18);border-radius:8px;padding:.65rem .85rem .65rem 1.5rem;margin:.15rem 0 .35rem;}
-.exp-bullets li.highlight::before{content:'★';color:var(--accent);top:.65rem;}
-/* VUMC GO-LIVES CALLOUT */
-.golive-strip{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 .5rem;}
-.golive-pill{font-family:var(--mono);font-size:.67rem;font-weight:600;padding:.28rem .65rem;border-radius:5px;background:rgba(232,98,42,.07);border:1px solid rgba(232,98,42,.22);color:var(--accent);letter-spacing:.04em;}
-/* SITES BUILT */
-#sites{background:var(--bg2);}
-.sites-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;}
-.site-card{background:var(--bg2);padding:1.75rem;position:relative;transition:background var(--t300);display:flex;flex-direction:column;gap:.85rem;}
-.site-card::after{content:'';position:absolute;inset:0;background:radial-gradient(200px circle at var(--mx,50%) var(--my,50%),rgba(232,98,42,.06),transparent 70%);opacity:0;transition:opacity .4s;pointer-events:none;}
-.site-card:hover::after{opacity:1;}.site-card:hover{background:var(--bg3);}
-.site-icon{width:38px;height:38px;border-radius:9px;background:rgba(232,98,42,.1);border:1px solid rgba(232,98,42,.18);display:flex;align-items:center;justify-content:center;font-size:1rem;}
-.site-name{font-size:.95rem;font-weight:600;color:var(--text);}
-.site-desc{font-size:.82rem;color:var(--text3);line-height:1.65;flex:1;}
-.site-stack{display:flex;flex-wrap:wrap;gap:.35rem;}
-.tag{font-family:var(--mono);font-size:.63rem;padding:.22rem .55rem;border-radius:5px;background:var(--surface);border:1px solid var(--border);color:var(--muted2);letter-spacing:.04em;}
-.site-link{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:500;color:var(--accent);transition:gap var(--t300);}
-.site-link:hover{gap:.6rem;}
-.site-link svg{width:12px;height:12px;}
-.site-category{font-family:var(--mono);font-size:.63rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;}
-/* DARK FIRE TOOLS */
-#tools{background:var(--bg);}
-.tools-header{display:flex;align-items:center;gap:1rem;margin-bottom:.5rem;}
-.tools-brand-link{font-family:var(--mono);font-size:.75rem;color:var(--accent);border:1px solid rgba(232,98,42,.3);padding:.2rem .6rem;border-radius:5px;transition:all var(--t300);}
-.tools-brand-link:hover{background:rgba(232,98,42,.08);}
-.tools-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem;}
-.tool-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;display:flex;flex-direction:column;gap:.85rem;transition:all var(--t300);position:relative;overflow:hidden;}
-.tool-card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0;transition:opacity var(--t300);}
-.tool-card:hover{border-color:var(--border2);transform:translateY(-2px);box-shadow:0 16px 40px -8px rgba(0,0,0,.4);}
-.tool-card:hover::before{opacity:1;}
-.tool-header{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;}
-.tool-name{font-size:.95rem;font-weight:600;color:var(--text);}
-.tool-badge{font-family:var(--mono);font-size:.62rem;padding:.2rem .55rem;border-radius:5px;background:rgba(232,98,42,.1);border:1px solid rgba(232,98,42,.2);color:var(--accent);white-space:nowrap;flex-shrink:0;}
-.tool-badge.live{background:rgba(34,197,94,.08);border-color:rgba(34,197,94,.2);color:var(--green);}
-.tool-badge.ps{background:rgba(56,136,255,.08);border-color:rgba(56,136,255,.2);color:#60a5fa;}
-.tool-desc{font-size:.83rem;color:var(--text3);line-height:1.65;flex:1;}
-.tool-tags{display:flex;flex-wrap:wrap;gap:.35rem;}
-.tool-link{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:500;color:var(--accent);transition:gap var(--t300);margin-top:auto;}
-.tool-link:hover{gap:.65rem;}
-/* DARK FIRE SECTION */
-#darkfire{background:var(--bg2);}
-.darkfire-inner{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
-.darkfire-logo{font-size:2rem;font-weight:800;letter-spacing:-.04em;color:var(--accent);margin-bottom:.5rem;}
-.darkfire-logo span{color:var(--text);}
-.darkfire-desc{font-size:.9rem;color:var(--text3);line-height:1.75;max-width:50ch;margin-bottom:2rem;}
-.darkfire-services{display:flex;flex-direction:column;gap:.75rem;margin-bottom:2rem;}
-.df-service{display:flex;align-items:flex-start;gap:.85rem;padding:.85rem 1rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);transition:border-color var(--t300);}
-.df-service:hover{border-color:rgba(232,98,42,.3);}
-.df-icon{font-size:1rem;flex-shrink:0;margin-top:.1rem;}
-.df-service-name{font-size:.86rem;font-weight:600;color:var(--text);}
-.df-service-desc{font-size:.78rem;color:var(--text3);margin-top:.15rem;}
-.darkfire-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;}
-.df-stat{background:var(--bg3);padding:1.5rem;text-align:center;}
-.df-stat-num{font-size:1.8rem;font-weight:700;color:var(--accent);letter-spacing:-.03em;font-family:var(--mono);}
-.df-stat-label{font-size:.75rem;color:var(--text3);margin-top:.2rem;}
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px;padding:48px 0;border-top:1px solid var(--line)}
+.job:first-of-type{padding-top:0;border-top:0}
+.job-meta{position:sticky;top:calc(var(--nav) + 24px);align-self:start}
+.job-dates{font:500 14px var(--mono);color:var(--text)}
+.job-loc{font-size:14px;color:var(--text-3);margin-top:4px}
+.job-tag{display:inline-block;margin-top:14px;font:500 12px var(--mono);letter-spacing:.04em;padding:4px 9px;border-radius:6px;border:1px solid var(--accent-line);color:var(--accent);background:var(--accent-soft)}
+.job h3{font-size:25px;font-weight:600;letter-spacing:-.025em;line-height:1.25}
+.job-co{font-size:17px;color:var(--accent);font-weight:500;margin-top:4px}
+.job-ctx{font-size:15px;color:var(--text-3);margin-top:6px}
+.golives{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px}
+.golives span{font-size:13.5px;padding:6px 11px;border-radius:7px;background:var(--bg-2);border:1px solid var(--line);color:var(--text-2)}
+.stories{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto auto;gap:14px;margin-bottom:36px}
+.story{position:relative;padding:24px;border-radius:var(--r);border:1px solid var(--line);background:var(--bg-2);overflow:hidden}
+.story:first-child{grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;border-color:var(--accent-line);background:linear-gradient(160deg,var(--accent-soft),transparent 60%),var(--bg-2)}
+.story-kicker{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.story h4{font-size:19px;font-weight:600;letter-spacing:-.02em;line-height:1.3;margin-bottom:10px}
+.story:first-child h4{font-size:24px}
+.story p{font-size:15.5px;color:var(--text-2)}
+.story-out{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font:500 13px var(--mono);color:var(--ok)}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:32px 44px}
+.group h5{font:500 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-3);padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.bullets li{position:relative;padding-left:18px;font-size:15.5px;color:var(--text-2);margin-bottom:11px}
+.bullets li::before{content:'';position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:2px;background:var(--line-2)}
+.bullets strong{color:var(--text);font-weight:600}
+.job.compact h3{font-size:21px}
+.job.compact .bullets{margin-top:18px}
+.before-it{margin-top:18px;font-size:15px;color:var(--text-3)}
+
+/* PROJECTS */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.card{--mx:50%;--my:50%;position:relative;display:flex;flex-direction:column;padding:26px;border-radius:var(--r-lg);border:1px solid var(--line);background:var(--bg);transition:border-color .3s,transform .3s var(--ease);isolation:isolate;min-width:0}
+.card::before{content:'';position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:radial-gradient(260px circle at var(--mx) var(--my),var(--accent),transparent 65%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .35s;z-index:-1}
+.card:hover{transform:translateY(-3px)}
+.card:hover::before{opacity:1}
+.span-4{grid-column:span 4}.span-3{grid-column:span 3}.span-2{grid-column:span 2}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.card-cat{font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--text-3)}
+.live{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);color:var(--ok)}
+.live::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
+.card h3{font-size:22px;font-weight:600;letter-spacing:-.025em;margin-bottom:10px}
+.card p{font-size:15.5px;color:var(--text-2);flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.tags span{font:500 12px var(--mono);padding:4px 8px;border-radius:6px;background:var(--bg-2);border:1px solid var(--line);color:var(--text-2)}
+.card-link{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;font-weight:500;color:var(--accent)}
+.card-link span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card-link svg{width:16px;height:16px;flex-shrink:0;transition:transform .25s var(--ease)}
+.card:hover .card-link svg{transform:translate(2px,-2px)}
+.card-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.card-feature .card-body{display:flex;flex-direction:column}
+/* interactive phishing demo */
+.mock{border:1px solid var(--line);border-radius:14px;background:var(--bg-2);padding:16px 18px;font-size:14px;align-self:center}
+.mock-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:10px;margin-bottom:4px;border-bottom:1px solid var(--line);font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.mock-score{color:var(--text-3)}.mock-score b{color:var(--text);font-weight:500}
+.mock-row{display:flex;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);color:var(--text-3)}
+.mock-row b{font-weight:500;color:var(--text-2);min-width:56px}
+.mock-row span{min-width:0;overflow-wrap:anywhere}
+.mock-body{padding-top:12px;color:var(--text-2);line-height:1.6}
+.tell{display:inline;font:inherit;color:inherit;padding:1px 3px;margin:0 -1px;border-radius:4px;border-bottom:1.5px dashed transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.tell:hover{background:var(--bg-3);border-bottom-color:var(--control)}
+.tell.found{color:var(--text);background:var(--accent-soft);border-bottom:1.5px solid var(--accent);animation:pop .45s var(--ease)}
+@keyframes pop{0%{transform:scale(.92)}60%{transform:scale(1.06)}100%{transform:scale(1)}}
+.mock-cta{margin-top:12px}
+.tell-btn{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;margin:0;border-radius:8px;background:#2f6fd6;color:#fff;font-weight:600;font-size:13.5px;border:0}
+.tell-btn:hover{background:#2a63bf}
+.tell-btn.found{background:#2f6fd6;color:#fff;outline:2px solid var(--accent);outline-offset:3px}
+.mock-why{margin-top:14px;min-height:44px;font-size:13.5px;line-height:1.5;color:var(--text-3)}
+.mock-why strong{color:var(--accent);font-weight:600}
+.mock-foot{display:flex;align-items:center;gap:12px;margin-top:6px}
+.mock-meter{flex:1;height:4px;border-radius:4px;background:var(--bg-3);overflow:hidden}
+.mock-meter i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);transition:transform .5s var(--ease)}
+.mock-reset{font:500 12px var(--mono);color:var(--text-3);padding:6px 8px;border-radius:6px}
+.mock-reset:hover{color:var(--text);background:var(--bg-3)}
+.mock.done .mock-head{color:var(--ok)}
+.more{margin-top:44px}
+.more-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.more-head h3{font-size:20px;font-weight:600;letter-spacing:-.02em}
+.more-head a{font-size:14.5px;color:var(--accent);font-weight:500}
+.tool-list{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
+.tool-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start;padding:18px 0;border-bottom:1px solid var(--line)}
+.tool-row h4{font-size:16.5px;font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tool-row h4 em{font:500 11.5px var(--mono);font-style:normal;padding:2px 7px;border-radius:5px;background:var(--bg-3);color:var(--text-3)}
+.tool-row p{font-size:14.5px;color:var(--text-3);margin-top:4px}
+.tool-row a{font-size:14px;color:var(--accent);font-weight:500;white-space:nowrap;padding-top:2px}
+.tool-row a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* DARK FIRE */
+.df{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:start}
+.df-name{font-size:clamp(36px,4.5vw,52px);font-weight:700;letter-spacing:-.05em;line-height:1}
+.df-name span{color:var(--accent)}
+.df-tag{font:500 13px var(--mono);letter-spacing:.1em;color:var(--text-3);margin:12px 0 22px;text-transform:uppercase}
+.df p{color:var(--text-2);font-size:16.5px;max-width:52ch}
+.df-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.tiers{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--bg);overflow:hidden}
+.tier{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:22px 24px;border-bottom:1px solid var(--line)}
+.tier:last-child{border:0}
+.tier h4{font-size:18px;font-weight:600;letter-spacing:-.015em}
+.tier .price{font:500 18px var(--mono);color:var(--accent);text-align:right}
+.tier p{grid-column:1/-1;font-size:15px;color:var(--text-3)}
+.tiers-note{padding:14px 24px;background:var(--bg-3);font-size:14px;color:var(--text-3)}
+
 /* SKILLS */
-#skills{background:var(--bg);}
-.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem;}
-.skill-group{border-top:2px solid var(--border);padding-top:1.25rem;}
-.skill-group-name{font-size:.78rem;font-weight:600;color:var(--text2);letter-spacing:.06em;text-transform:uppercase;margin-bottom:.85rem;}
-.skill-pills{display:flex;flex-wrap:wrap;gap:.4rem;}
-.skill-pill{font-size:.78rem;font-weight:500;padding:.3rem .7rem;border-radius:6px;background:var(--surface);border:1px solid var(--border);color:var(--text2);transition:all var(--t300);}
-.skill-pill:hover{border-color:rgba(232,98,42,.4);color:var(--text);background:var(--bg3);}
-/* CERTS */
-#certs{background:var(--bg2);}
-.certs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;}
-.cert-card{background:var(--bg2);padding:1.5rem 1.4rem;display:flex;gap:1rem;align-items:flex-start;transition:background var(--t300);}
-.cert-card:hover{background:var(--bg3);}
-.cert-icon{width:40px;height:40px;flex-shrink:0;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;}
-.cert-icon.active{background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.2);}
-.cert-icon.progress{background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.2);}
-.cert-icon.other{background:var(--surface);border:1px solid var(--border);}
-.cert-name{font-size:.9rem;font-weight:600;color:var(--text);margin-bottom:.2rem;}
-.cert-detail{font-size:.75rem;color:var(--text3);}
-.cert-status{font-family:var(--mono);font-size:.6rem;font-weight:600;letter-spacing:.08em;margin-top:.5rem;padding:.2rem .5rem;border-radius:4px;display:inline-block;}
-.cert-status.active{color:var(--green);background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.2);}
-.cert-status.progress{color:var(--amber);background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.2);}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.skill-col{border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;background:var(--bg-2)}
+.skill-col h3{font-size:20px;font-weight:600;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.skill-col > p{font-size:15px;color:var(--text-3);margin:6px 0 22px}
+.skill-set{margin-bottom:20px}
+.skill-set:last-child{margin-bottom:0}
+.skill-set h4{font:500 12.5px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--text-3);margin-bottom:10px}
+.skill-pills{display:flex;flex-wrap:wrap;gap:7px}
+.skill-pills span{font-size:14.5px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+.badge-prod,.badge-lab{font:500 11.5px var(--mono);padding:3px 8px;border-radius:5px;letter-spacing:.04em}
+.badge-prod{color:var(--ok);background:var(--ok-soft)}
+.badge-lab{color:var(--accent);background:var(--accent-soft)}
+
+/* CREDENTIALS */
+.creds{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px}
+.cred-list{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--bg)}
+.cred{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.cred:last-child{border:0}
+.cred-ic{width:48px;height:48px;border-radius:11px;display:grid;place-items:center;font:500 15px var(--mono);border:1px solid var(--line);background:var(--bg-2);color:var(--ok)}
+.cred h4{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.cred p{font-size:14.5px;color:var(--text-3)}
+.cred .pill-ok{margin:0}
+.wip{border:1px solid var(--accent-line);border-radius:var(--r-lg);padding:28px;background:linear-gradient(165deg,var(--accent-soft),transparent 55%),var(--bg)}
+.wip h3{font:500 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
+.wip-item{margin-bottom:28px}
+.wip-item:last-child{margin-bottom:0}
+.wip-top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.wip-top h4{font-size:19px;font-weight:600;letter-spacing:-.015em}
+.wip-top span{font:500 14px var(--mono);color:var(--text-2)}
+.wip-item p{font-size:15px;color:var(--text-3);margin-top:4px}
+.bar{height:6px;border-radius:6px;background:var(--bg-3);margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;width:var(--w);border-radius:inherit;background:var(--accent);transform-origin:0 50%;transform:scaleX(1);transition:transform 1.2s var(--ease)}
+.js .bar i:not(.in){transform:scaleX(0)}
+
 /* CONTACT */
-#contact{background:var(--bg);}
-.contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;}
-.contact-heading{font-size:clamp(2rem,4vw,3rem);font-weight:700;letter-spacing:-.03em;color:var(--text);line-height:1.1;margin-bottom:1rem;}
-.contact-heading span{color:var(--accent);}
-.contact-note{font-size:.9rem;color:var(--text3);line-height:1.7;margin-bottom:2rem;}
-.contact-links{display:flex;flex-direction:column;gap:.75rem;}
-.contact-link{display:flex;align-items:center;gap:1rem;padding:.85rem 1rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);font-size:.84rem;color:var(--text2);transition:all var(--t300);}
-.contact-link:hover{border-color:rgba(232,98,42,.3);color:var(--text);transform:translateX(4px);}
-.contact-link-icon{width:34px;height:34px;background:var(--bg3);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;}
-.contact-link-label{font-size:.7rem;color:var(--text3);font-family:var(--mono);margin-bottom:.1rem;letter-spacing:.06em;}
-.contact-link-val{font-size:.85rem;font-weight:500;color:var(--text);}
-.availability-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2rem;position:sticky;top:80px;}
-.availability-header{display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;color:var(--green);margin-bottom:1.25rem;font-family:var(--mono);}
-.availability-title{font-size:1.3rem;font-weight:700;color:var(--text);letter-spacing:-.02em;margin-bottom:.5rem;}
-.availability-desc{font-size:.83rem;color:var(--text3);line-height:1.65;margin-bottom:1.5rem;}
-.avail-row{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;padding-bottom:.6rem;border-bottom:1px solid var(--border);}
-.avail-row:last-child{border-bottom:none;padding-bottom:0;}
-.avail-key{color:var(--text3);}.avail-val{font-weight:500;color:var(--text);}
-footer{background:var(--bg2);border-top:1px solid var(--border);padding:2rem;}
-.footer-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;}
-.footer-copy{font-size:.78rem;color:var(--text3);font-family:var(--mono);}
-.footer-links{display:flex;gap:1.25rem;}
-.footer-links a{font-size:.78rem;color:var(--text3);transition:color var(--t300);}
-.footer-links a:hover{color:var(--accent);}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease);}
-.reveal.visible{opacity:1;transform:translateY(0);}
-@media(max-width:1024px){.hero{grid-template-columns:1fr;padding:6rem 2rem 3rem;gap:2.5rem;}.hero-right{display:none;}.darkfire-inner,.contact-inner{grid-template-columns:1fr;gap:2.5rem;}}
-@media(max-width:768px){.nav-links,.nav-cta{display:none;}.hamburger{display:flex;}.exp-item{grid-template-columns:1fr;gap:.75rem;}.exp-meta{display:flex;gap:1.5rem;align-items:center;}section{padding:3.5rem 0;}}
-@media(max-width:500px){nav{padding:0 1rem;}.container{padding:0 1.25rem;}.hero{padding:5.5rem 1.25rem 2.5rem;}.hero-name{font-size:2rem;}}
+.contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:start}
+.contact h2{font-size:clamp(44px,6vw,72px);font-weight:600;letter-spacing:-.055em;line-height:1}
+.contact h2 span{color:var(--accent)}
+.contact-note{font-size:17px;color:var(--text-2);margin:20px 0 32px;max-width:52ch}
+.links{border-top:1px solid var(--line)}
+.link-row{display:grid;grid-template-columns:110px 1fr 20px;align-items:center;gap:16px;padding:17px 0;border-bottom:1px solid var(--line);transition:padding .25s var(--ease),color .2s}
+.link-row:hover{padding-left:8px;color:var(--accent)}
+.link-row .k{font:500 12.5px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--text-3)}
+.link-row .v{font-size:16.5px;font-weight:500;overflow-wrap:anywhere}
+.link-row svg{width:18px;height:18px;color:var(--text-3)}
+.avail{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--bg-2);padding:28px;position:sticky;top:calc(var(--nav) + 24px)}
+.avail-h{display:flex;align-items:center;gap:10px;font:500 12.5px var(--mono);letter-spacing:.08em;color:var(--ok);text-transform:uppercase;margin-bottom:16px}
+.avail h3{font-size:23px;font-weight:600;letter-spacing:-.025em;margin-bottom:8px}
+.avail > p{font-size:15.5px;color:var(--text-2);margin-bottom:20px}
+.avail dl{margin-bottom:24px}
+.avail dl div{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.avail dt{color:var(--text-3)}
+.avail dd{text-align:right;color:var(--text);font-weight:500}
+.avail .btn{width:100%}
 
+footer{border-top:1px solid var(--line);padding:32px 0;background:var(--bg-2)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--text-3)}
+.foot nav{display:flex;gap:20px}
+.foot a:hover{color:var(--accent)}
 
-/* Portfolio design system */
-:root{--bg:#101110;--bg2:#151614;--bg3:#1b1d19;--surface:#20221e;--border:#30332c;--border2:#44483e;--accent:#ef9a67;--accent2:#ffc29c;--text:#f0f0e7;--text2:#bfc1b5;--text3:#9b9f91;--muted:#949989;--muted2:#acb09f;--green:#a9c987;--radius:12px;--radius-lg:18px}
-[data-theme=light]{--bg:#f6f4ed;--bg2:#eeece3;--bg3:#e6e5db;--surface:#fffdf7;--border:#d3d4c7;--border2:#b5b7a8;--accent:#a04420;--accent2:#8a3718;--text:#232a20;--text2:#4d5748;--text3:#606957;--muted:#616957;--muted2:#5e6755;--green:#426b29}
-::selection{background:var(--accent);color:var(--bg)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:5px}button,input{font:inherit}button{touch-action:manipulation}section[id]{scroll-margin-top:100px} [hidden]{display:none!important}
-nav{height:80px;padding:0 max(32px,calc((100vw - 1280px)/2));background:color-mix(in srgb,var(--bg) 90%,transparent)}
-.nav-logo{display:flex;align-items:center;gap:12px;color:var(--text);font-size:13px;letter-spacing:-.03em}.logo-mark{display:grid;place-items:center;width:35px;height:35px;border:1px solid var(--accent);color:var(--accent);border-radius:8px;font-size:15px}.nav-links a{font-size:12px;padding:8px 10px;color:var(--text2)}.nav-links a[aria-current]{background:var(--surface);color:var(--accent)}.nav-cta{background:var(--text);color:var(--bg);padding:11px 18px;border-radius:7px}.theme-toggle{width:38px;height:38px;background:transparent}.mobile-menu{top:80px}
-.container{max-width:1280px;padding:0 32px}.hero{max-width:1280px;min-height:780px;grid-template-columns:1.1fr 1fr;gap:65px;padding:155px 32px 80px!important;position:relative}.hero-left{padding:0}.hero-eyebrow{background:none;border:none;padding:0;font-size:10px;letter-spacing:.1em;margin-bottom:27px;color:var(--text2)}.status-dot{width:7px;height:7px;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 10%,transparent)}.hero-name{font-size:clamp(60px,6.6vw,88px);font-weight:500;letter-spacing:-.065em;line-height:.99;margin-bottom:25px}.hero-name span{color:var(--accent)}.hero-title{font-size:15px;max-width:420px;line-height:1.7;margin-bottom:15px}.hero-desc{font-size:14px;line-height:1.8;color:var(--text3);margin-bottom:27px}.hero-actions{gap:10px;margin-bottom:27px}.btn-primary,.btn-ghost{padding:13px 18px;border-radius:7px;font-size:12px;letter-spacing:0}.btn-primary{color:#20160e;background:var(--accent)}[data-theme=light] .btn-primary{color:#fff}.hero-badges{gap:7px}.badge{font-size:9px;padding:5px 8px;background:transparent;border-radius:4px}.badge.active{color:var(--green);border-color:var(--border);background:none}.badge.progress{color:var(--accent);border-color:var(--border);background:none}
-.hero-right{display:block;min-width:0}.signal-card{border:1px solid var(--border);border-radius:18px;overflow:hidden;background:var(--bg2);position:relative}.signal-top,.signal-bottom{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;font:10px var(--mono);color:var(--text3);letter-spacing:.08em}.signal-top{border-bottom:1px solid var(--border)}.signal-top b{font-weight:400;color:var(--green)}.signal-art{height:300px;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:32px 32px;position:relative;display:grid;place-items:center}.signal-art:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse,transparent,var(--bg2) 75%)}.signal-art svg{position:relative;width:100%;height:100%;color:var(--accent)}.signal-bottom{border-top:1px solid var(--border);letter-spacing:0}.signal-bottom strong{font:500 13px var(--font);color:var(--text)}.terminal{margin-top:16px;border-radius:12px;box-shadow:none;background:var(--bg2)}.terminal summary{padding:14px 18px;font:11px var(--mono);color:var(--text2);cursor:pointer}.terminal-bar{display:none}.terminal-body{font-size:10px;overflow-wrap:anywhere}.hero-caption{display:flex;gap:10px;align-items:center;margin-top:17px;font:10px var(--mono);color:var(--text3)}.hero-caption:before{content:'';width:24px;height:1px;background:var(--accent)}
-.proof-strip{max-width:1216px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.proof-item{padding:27px 30px;border-right:1px solid var(--border)}.proof-item:first-child{padding-left:0}.proof-item:last-child{border:0}.proof-item strong{font-size:32px;letter-spacing:-.05em;font-weight:500;display:block}.proof-item span{font:10px var(--mono);color:var(--text3)}
-section{padding:96px 0}.divider{display:none}.section-tag{font-size:10px;letter-spacing:.13em;margin-bottom:15px}.section-title{font-size:clamp(32px,4vw,45px);font-weight:500;letter-spacing:-.045em}.section-sub{font-size:14px;max-width:65ch;color:var(--text3);margin-top:15px;margin-bottom:35px}.exp-item{grid-template-columns:190px 1fr;padding:30px 0;gap:35px}.exp-item:first-child{border-top:1px solid var(--border)}.exp-role{font-size:20px;letter-spacing:-.02em}.exp-company{margin:6px 0}.exp-subtitle{font-size:10px;line-height:1.8}.exp-meta{padding-top:5px}.exp-num{color:var(--accent);margin-bottom:12px}.exp-bullets li{font-size:13px}.exp-bullets li.highlight{padding:16px 16px 16px 28px;background:var(--bg2);border-color:var(--border)}.exp-bullets li.highlight:before{top:16px;left:10px}.golive-pill{font-size:9px;border-color:var(--border);background:var(--bg2);color:var(--text2)}.experience-more{margin-top:18px;color:var(--text2)}.experience-more summary{cursor:pointer;font-size:12px;color:var(--accent);padding:10px 0}.experience-more ul{margin-top:15px}
-.sites-grid,.tools-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border:0;background:none;border-radius:0;overflow:visible}.site-card,.tool-card{border:1px solid var(--border);background:var(--bg);border-radius:12px;padding:25px;gap:15px;min-width:0;transition:transform .25s,border-color .25s}.site-card:hover,.tool-card:hover{transform:translateY(-4px);border-color:var(--accent);background:var(--bg)}.site-icon{width:46px;height:46px;font:20px var(--mono);background:var(--bg3);border-color:var(--border);color:var(--accent)}.site-name,.tool-name{font-size:18px;font-weight:500;letter-spacing:-.025em}.site-desc,.tool-desc{font-size:13px;color:var(--text3)}.site-category{font-size:9px;color:var(--text3)}.site-link,.tool-link{border-top:1px solid var(--border);padding-top:16px;margin-top:4px;font-size:11px;overflow-wrap:anywhere}.tag{font-size:9px;background:var(--bg2);color:var(--text2)}.tool-badge{font-size:8px}.project-toolbar{display:flex;justify-content:space-between;gap:18px;margin:0 0 25px;align-items:center;flex-wrap:wrap}.filters{display:flex;gap:6px;flex-wrap:wrap}.filter{border:1px solid var(--border);background:transparent;color:var(--text2);border-radius:6px;padding:9px 13px;font-size:11px;cursor:pointer}.filter[aria-pressed=true]{background:var(--text);border-color:var(--text);color:var(--bg)}.project-search{border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);padding:10px 13px;width:230px;font-size:12px}.project-count{font:10px var(--mono);color:var(--text3);margin-bottom:18px}.empty-state{padding:35px;border:1px dashed var(--border);border-radius:12px;color:var(--text2)}
-.darkfire-inner{gap:70px}.darkfire-logo{font-size:44px;font-weight:500}.darkfire-desc{font-size:14px}.df-service{background:var(--bg);padding:18px}.df-icon{color:var(--accent)}.darkfire-stats{gap:12px;background:none;border:none}.df-stat{border:1px solid var(--border);border-radius:12px;padding:30px 18px;background:var(--bg)}.df-stat-num{font-family:var(--font);font-size:40px;font-weight:500}.df-stat-label{font-size:12px}.skills-grid{grid-template-columns:repeat(3,1fr);gap:35px}.skill-group{border-top:1px solid var(--border);padding-top:20px}.skill-group-name{color:var(--accent);font:10px var(--mono)}.skill-pill{font-size:11px;background:transparent;padding:7px 10px}.certs-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;background:none;border:0;overflow:visible}.cert-card{border:1px solid var(--border);border-radius:10px;background:var(--bg);padding:23px 18px}.cert-name{font-size:13px}.cert-detail{font-size:11px}.cert-icon{font:14px var(--mono);color:var(--green)}.contact-heading{font-size:clamp(48px,6vw,75px);font-weight:500;letter-spacing:-.055em}.contact-note{font-size:14px}.contact-link{background:transparent;border-width:0 0 1px;border-radius:0;padding:13px 0}.contact-link-icon{background:var(--bg2);color:var(--accent);font-family:var(--mono)}.contact-link-val{font-size:13px;overflow-wrap:anywhere}.availability-card{background:var(--bg2);padding:30px}.availability-header{font-size:10px}.avail-row{gap:24px;align-items:start}.avail-val{text-align:right;font-size:11px}.avail-key{font-size:11px;white-space:nowrap}.footer-copy{font-size:10px}.footer-links a{font-size:11px}.reveal{opacity:1;transform:none}.skip-link{position:fixed;top:-80px;left:20px;z-index:200;background:var(--text);color:var(--bg);padding:12px}.skip-link:focus{top:12px}.scroll-progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);width:0;z-index:101}
-@media(min-width:1050px){.site-card:first-child{grid-column:span 2;display:grid;grid-template-columns:60px 1fr;column-gap:20px}.site-card:first-child .site-icon{grid-column:1;grid-row:2/5}.site-card:first-child .site-category{grid-column:1/-1}.site-card:first-child .site-name,.site-card:first-child .site-desc,.site-card:first-child .site-stack,.site-card:first-child .site-link{grid-column:2}.site-card:first-child .site-name{font-size:27px}}
-@media(max-width:1100px){.nav-links a{padding:7px;font-size:10px}.hero{gap:30px}.hero-name{font-size:70px}.proof-strip{margin:0 32px}.sites-grid,.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.darkfire-inner,.contact-inner{grid-template-columns:1fr 1fr;gap:35px}}
-@media(max-width:800px){nav{padding:0 22px}.nav-links,.nav-cta{display:none}.hamburger{display:flex;padding:10px}.hero{grid-template-columns:1fr;padding:135px 24px 50px!important;gap:40px}.hero-name{font-size:76px}.hero-desc{max-width:60ch}.hero-right{display:block}.signal-art{height:240px}.hero{min-height:auto}.proof-strip{margin:0 24px;grid-template-columns:repeat(2,1fr)}.proof-item{padding:22px!important}.proof-item:nth-child(2){border:0}.proof-item:nth-child(-n+2){border-bottom:1px solid var(--border)}.proof-item strong{font-size:28px}.container{padding:0 24px}section{padding:65px 0}.exp-item{grid-template-columns:1fr;gap:14px}.exp-meta{display:flex;gap:15px;flex-wrap:wrap}.exp-num{margin:0}.darkfire-inner,.contact-inner{grid-template-columns:1fr}.skills-grid,.certs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tools-header{flex-wrap:wrap}.contact-inner{gap:40px}}
-@media(max-width:520px){.hero-name{font-size:65px}.hero-eyebrow{font-size:8px}.hero-actions{gap:8px}.btn-primary,.btn-ghost{font-size:11px;padding:12px 13px}.sites-grid,.tools-grid,.certs-grid{grid-template-columns:1fr}.skills-grid{gap:25px 15px}.project-search{width:100%}.proof-item span{font-size:9px}.tools-brand-link{font-size:10px}.exp-role{font-size:18px}.availability-card{padding:22px}.signal-top,.signal-bottom{padding:15px;font-size:8px}.signal-bottom strong{font-size:11px}.site-card{padding:22px}.footer-inner{align-items:start}.footer-copy{line-height:1.9}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
-@media print{nav,.mobile-menu,.scroll-progress,.project-toolbar,.hero-right{display:none!important}body{background:white;color:black}.hero{min-height:0;display:block;padding:20px!important}section{padding:25px 0}.exp-item,.site-card,.tool-card{break-inside:avoid}}
+/* QUICK JUMP (command palette) */
+.k-btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 10px 0 14px;border-radius:10px;border:1px solid var(--control);color:var(--text-2);font-size:14px;transition:border-color .2s,color .2s}
+.k-btn:hover{border-color:var(--accent);color:var(--text)}
+.k-btn svg{width:16px;height:16px}
+kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px solid var(--line-2);background:var(--bg-2);color:var(--text-3)}
+.palette{position:fixed;inset:0;z-index:300;display:grid;justify-items:center;align-items:start;padding:12vh 16px 16px}
+.palette-backdrop{position:absolute;inset:0;background:rgba(8,8,10,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);animation:fade .2s ease}
+.palette-box{position:relative;width:100%;max-width:600px;border:1px solid var(--line-2);border-radius:16px;background:var(--bg-2);box-shadow:0 40px 80px -20px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.04);overflow:hidden;animation:rise .28s var(--ease)}
+@keyframes fade{from{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(10px) scale(.98)}}
+.palette-input{display:flex;align-items:center;gap:12px;padding:0 18px;border-bottom:1px solid var(--line)}
+.palette-input svg{width:18px;height:18px;color:var(--text-3);flex-shrink:0}
+.palette-input input{flex:1;min-width:0;height:58px;border:0;outline:0;background:none;color:var(--text);font:inherit;font-size:16.5px}
+.palette-input input::placeholder{color:var(--text-3)}
+.palette-list{max-height:min(52vh,420px);overflow-y:auto;padding:8px;overscroll-behavior:contain}
+.p-group{padding:12px 12px 6px;font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+.p-item{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;cursor:pointer;color:var(--text-2);font-size:15px}
+.p-item .p-ic{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--bg-3);border:1px solid var(--line);font:500 12px var(--mono);color:var(--text-3);flex-shrink:0}
+.p-item .p-hint{margin-left:auto;font:500 12px var(--mono);color:var(--text-3)}
+.p-item[aria-selected="true"]{background:var(--accent-soft);color:var(--text)}
+.p-item[aria-selected="true"] .p-ic{border-color:var(--accent-line);color:var(--accent)}
+.p-empty{padding:28px 12px;text-align:center;color:var(--text-3);font-size:15px}
+.palette-foot{display:flex;gap:18px;padding:10px 18px;border-top:1px solid var(--line);background:var(--bg-3);font-size:13px;color:var(--text-3)}
+.palette-foot kbd{margin-right:4px}
+
+/* TOAST */
+.toast{position:fixed;left:50%;bottom:28px;z-index:310;transform:translate(-50%,20px);opacity:0;pointer-events:none;padding:12px 18px;border-radius:12px;background:var(--text);color:var(--bg);font-size:14.5px;font-weight:500;box-shadow:0 20px 40px -12px rgba(0,0,0,.4);transition:opacity .25s,transform .35s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* HERO SPOTLIGHT: grid lights up under the cursor */
+.hero-spot{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s;background-image:linear-gradient(var(--accent-line) 1px,transparent 1px),linear-gradient(90deg,var(--accent-line) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(220px circle at var(--hx,50%) var(--hy,50%),#000,transparent 75%);mask-image:radial-gradient(220px circle at var(--hx,50%) var(--hy,50%),#000,transparent 75%)}
+.hero.lit .hero-spot{opacity:1}
+
+/* COPY EMAIL */
+.link-split{grid-template-columns:110px 1fr 44px}
+.link-split .v:hover{color:var(--accent)}
+.link-split:hover{padding-left:0}
+.copy-btn{width:44px;height:44px;display:grid;place-items:center;border-radius:10px;color:var(--text-3);margin:-12px 0}
+.copy-btn:hover{color:var(--accent);background:var(--bg-2)}
+.copy-btn svg{width:18px;height:18px}
+
+/* LIVE STATUS PINGS */
+.live[data-state="checking"]{color:var(--text-3)}
+.live[data-state="checking"]::before{animation:blink 1s steps(2) infinite}
+.live[data-state="slow"]{color:var(--warn)}
+@keyframes blink{50%{opacity:.2}}
+
+/* REVEAL */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0) * 70ms)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media (max-width:1080px){
+  .nav-links a{padding:8px 9px;font-size:13.5px}
+  .hero-grid{gap:44px}
+  .proof-grid{grid-template-columns:repeat(3,1fr)}
+  .proof-item:nth-child(3){border-right:0}
+  .proof-item:nth-child(-n+3){border-bottom:1px solid var(--line)}
+  .proof-item:nth-child(4){padding-left:0}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .span-4{grid-column:span 2}.span-3,.span-2{grid-column:span 1}
+}
+@media (max-width:900px){
+  .nav-links,.nav-resume{display:none}
+  .menu-btn{display:grid}
+  .k-btn{width:44px;padding:0;justify-content:center}
+  .k-label,.k-kbd{display:none}
+  .container,.nav-inner{padding:0 20px}
+  section{padding:76px 0}
+  .hero{padding:calc(var(--nav) + 44px) 0 56px}
+  .hero-grid,.why-grid,.df,.creds,.contact{grid-template-columns:1fr;gap:40px}
+  .job{grid-template-columns:1fr;gap:16px;padding:40px 0}
+  .job-meta{position:static;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+  .job-loc,.job-tag{margin-top:0}
+  .avail{position:static}
+}
+@media (max-width:680px){
+  .proof-grid{grid-template-columns:1fr 1fr}
+  .proof-item{padding:22px 16px!important;border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+  .proof-item:nth-child(2n){border-right:0!important}
+  .proof-item:last-child{grid-column:span 2;border-bottom:0!important;border-right:0!important}
+  .proof-num{font-size:32px}
+  .stories,.groups,.skills,.tool-list,.card-feature{grid-template-columns:1fr}
+  .story:first-child{grid-row:auto}
+  .bento{grid-template-columns:1fr}
+  .span-4,.span-3,.span-2{grid-column:auto}
+  .hero-cta .btn{flex:1 1 auto}
+  .snap-row{grid-template-columns:88px 1fr}
+  .link-row{grid-template-columns:84px 1fr 18px}
+  .link-split{grid-template-columns:84px 1fr 44px}
+  .palette{padding-top:10vh}
+  .palette-foot{display:none}
+  .cred{grid-template-columns:44px 1fr;padding:18px}
+  .cred .pill-ok{grid-column:2;justify-self:start}
+  .cred-ic{width:44px;height:44px}
+  .tier{padding:20px}
+  .skill-col,.wip,.avail{padding:22px}
+  .card{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+  .js .bar i:not(.in){transform:none}
+}
+@media print{
+  .palette,.toast,.hero-spot,.mock-foot,.nav,.mobile-menu,.progress,.skip,.snap-foot,.hero-cta,.df-cta,.avail .btn,.hero::before{display:none!important}
+  body{background:#fff;color:#111}
+  section{padding:24px 0}
+  .js .reveal{opacity:1;transform:none}
+  .job,.card,.story,.cred{break-inside:avoid}
+}
 </style>
 </head>
-<body><a class="skip-link" href="#experience">Skip to content</a><div aria-hidden="true" class="scroll-progress"></div>
-<nav>
-<a aria-label="Chance Cummings home" class="nav-logo" href="#top"><span class="logo-mark">cc.</span>CHANCE CUMMINGS<span style="color:var(--accent)"> / </span></a>
-<div class="nav-links">
-<a href="#experience">Experience</a>
-<a href="#sites">Projects</a>
-<a href="#tools">Tools</a>
-<a href="#skills">Skills</a>
-<a href="#certs">Credentials</a>
-<a href="#darkfire">Dark Fire</a>
-<a href="#contact">Contact</a>
-</div>
-<div class="nav-right">
-<button aria-label="Switch color theme" class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">◑</button>
-<a class="nav-cta" href="mailto:thechancecummings@gmail.com?subject=Interview%20Request">Let’s talk ↗</a>
-<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation" class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
-</div>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Chance Cummings, back to top"><span class="brand-mark">cc</span>Chance Cummings</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#darkfire">Dark Fire</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button class="k-btn" type="button" aria-label="Open quick search (Ctrl+K)" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="k-label">Quick jump</span><kbd class="k-kbd">⌘K</kbd>
+      </button>
+      <button class="icon-btn theme-btn" type="button" aria-label="Switch to light theme">
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm nav-resume" href="assets/Chance_Cummings_Resume.pdf" download>Resume
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg></a>
+      <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#credentials">Credentials</a>
+  <a href="#darkfire">Dark Fire</a>
+  <a href="#contact">Contact</a>
+  <a href="assets/Chance_Cummings_Resume.pdf" download>Download resume (PDF)</a>
 </nav>
-<div class="mobile-menu" id="mobileMenu">
-<a href="#experience" onclick="toggleMenu()">Experience</a>
-<a href="#sites" onclick="toggleMenu()">Projects</a>
-<a href="#tools" onclick="toggleMenu()">Tools</a>
-<a href="#skills" onclick="toggleMenu()">Skills</a>
-<a href="#certs" onclick="toggleMenu()">Credentials</a>
-<a href="#darkfire" onclick="toggleMenu()">Dark Fire</a>
-<a href="#contact" onclick="toggleMenu()">Contact</a>
+
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Quick jump" hidden>
+  <div class="palette-backdrop" data-close></div>
+  <div class="palette-box">
+    <div class="palette-input">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="text" placeholder="Search or jump to…" aria-label="Search" aria-controls="palette-list" autocomplete="off" spellcheck="false">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="palette-list" id="palette-list" role="listbox" aria-label="Results"></ul>
+    <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
 </div>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<main id="main">
 <!-- HERO -->
-<section class="hero" id="top" style="padding-top:calc(58px + 3rem);">
-<div class="hero-left reveal">
-<div class="hero-eyebrow"><span class="status-dot"></span>Open to Opportunities · Nashville, TN</div>
-<h1 class="hero-name">Chance<br/><span>Cummings</span></h1>
-<p class="hero-title"><strong>IT Field Service Technician (CTG)</strong> · Vanderbilt University Medical Center — Refresh Team</p>
-<p class="hero-desc">I deploy the systems people depend on—and build tools to help protect them. Healthcare enterprise IT, hands-on security projects, and a clear focus on the next step: cyber defense.</p>
-<div class="hero-actions"><a class="btn-primary" href="#sites">Explore my work <span aria-hidden="true">↗</span></a>
-<a class="btn-ghost" download="" href="assets/Chance_Cummings_Resume.pdf">
-<svg fill="none" height="14" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
-Resume PDF
-</a>
-<a class="btn-ghost" download="" href="assets/Cybersecurity Essentials for Small Businesses.docx">Free eBook</a>
-<a class="btn-ghost" href="mailto:thechancecummings@gmail.com?subject=Interview%20Request">Email Me</a>
+<section class="hero" id="top" aria-labelledby="hero-name">
+  <div class="hero-spot" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div>
+      <div class="status reveal"><span class="dot"></span>Open to SOC, security &amp; senior IT roles · Nashville, TN</div>
+      <h1 class="reveal" id="hero-name" style="--i:1">Chance<br><span>Cummings</span></h1>
+      <p class="hero-pitch reveal" style="--i:2">I keep a hospital's clinical endpoints running, and I build tools that help protect small businesses.</p>
+      <p class="hero-sub reveal" style="--i:3"><strong>IT Field Service Technician</strong> on the Refresh Team at <strong>Vanderbilt University Medical Center</strong> (CTG contract). CompTIA A+ and Network+, Security+ in progress. Next step: cyber defense.</p>
+      <div class="hero-cta reveal" style="--i:4">
+        <a class="btn btn-primary" href="assets/Chance_Cummings_Resume.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download resume</a>
+        <a class="btn btn-ghost" href="mailto:thechancecummings@gmail.com?subject=Interview%20Request">Email me</a>
+        <a class="btn btn-ghost" href="#projects">See my work</a>
+      </div>
+      <div class="target reveal" style="--i:5"><b>Targeting</b><span class="chip">SOC Analyst</span><span class="chip">Security Operations</span><span class="chip">Endpoint / Desktop Engineering</span></div>
+    </div>
+
+    <aside class="snapshot reveal" style="--i:3" aria-label="At a glance">
+      <div class="snap-head"><span>At a glance</span><span><span class="dot"></span>Available</span></div>
+      <dl class="snap-rows">
+        <div class="snap-row"><dt>Now</dt><dd>IT Field Service Tech, VUMC<small>CTG contract · since March 2026</small></dd></div>
+        <div class="snap-row"><dt>Sites</dt><dd>Nashville · Clarksville · Tullahoma</dd></div>
+        <div class="snap-row"><dt>Work</dt><dd>Imaging, deployment, Intune/ABM, go-lives<small>HIPAA-regulated clinical floors</small></dd></div>
+        <div class="snap-row"><dt>Certs</dt><dd><span class="pill-ok">A+</span><span class="pill-ok">Network+</span><span class="pill-ok">Google IT</span><span class="pill-wip">Security+ in progress</span></dd></div>
+        <div class="snap-row"><dt>School</dt><dd>B.S. Cybersecurity, WGU<small>About 50% complete</small></dd></div>
+        <div class="snap-row"><dt>Also</dt><dd>Founder, Dark Fire Security<small>12+ security tools shipped</small></dd></div>
+      </dl>
+      <div class="snap-foot">
+        <a class="btn btn-ghost btn-sm" href="https://linkedin.com/in/chance-cummings" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost btn-sm" href="https://github.com/jazzy216" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- PROOF -->
+<div class="proof" aria-label="Highlights">
+  <div class="container proof-grid">
+    <div class="proof-item reveal"><div class="proof-num"><span data-count="100">100</span><em>+</em></div><div class="proof-label">Clinical workstations &amp; WOW carts deployed</div></div>
+    <div class="proof-item reveal" style="--i:1"><div class="proof-num"><span data-count="7">7</span><em>+</em></div><div class="proof-label">Hospital unit go-lives supported</div></div>
+    <div class="proof-item reveal" style="--i:2"><div class="proof-num"><span data-count="32">32</span><em>+</em></div><div class="proof-label">iOS devices provisioned via Intune &amp; ABM</div></div>
+    <div class="proof-item reveal" style="--i:3"><div class="proof-num"><span data-count="3">3</span></div><div class="proof-label">Hospital sites covered in the field</div></div>
+    <div class="proof-item reveal" style="--i:4"><div class="proof-num"><span data-count="12">12</span><em>+</em></div><div class="proof-label">Security tools &amp; platforms shipped</div></div>
+  </div>
 </div>
-<div class="hero-badges">
-<span class="badge active">CompTIA A+</span>
-<span class="badge active">Network+</span>
-<span class="badge progress">Security+ (In Progress)</span>
-<span class="badge">WGU B.S. Cybersecurity</span>
-<span class="badge">Dark Fire Security</span>
-</div>
-</div>
-<div class="hero-right reveal" style="transition-delay:.15s"><div class="signal-card"><div class="signal-top"><span>FIELD NOTES / 001</span><b>● BUILDING + DEFENDING</b></div><div class="signal-art"><svg aria-label="Abstract shield connecting endpoints" fill="none" role="img" viewbox="0 0 480 300"><g opacity=".2" stroke="currentColor"><circle cx="240" cy="150" r="120"></circle><circle cx="240" cy="150" r="98" stroke-dasharray="3 8"></circle><path d="M25 150h115m200 0h115M240 10v40m0 200v40M75 60l80 55m170 70 80 55M75 240l80-55m170-70 80-55"></path></g><g stroke="currentColor"><path d="M240 64l66 26v57c0 47-31 72-66 90-35-18-66-43-66-90V90z" fill="var(--bg2)" stroke-width="1.5"></path><path d="M240 80l52 20v46c0 36-22 59-52 75-30-16-52-39-52-75v-46z" opacity=".35"></path><path d="m216 149 17 17 33-36" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path><rect fill="var(--bg2)" height="32" rx="7" width="32" x="39" y="134"></rect><rect fill="var(--bg2)" height="32" rx="7" width="32" x="409" y="134"></rect><circle cx="89" cy="70" fill="var(--bg2)" r="5"></circle><circle cx="391" cy="230" fill="var(--bg2)" r="5"></circle><circle cx="89" cy="230" fill="var(--bg2)" r="5"></circle><circle cx="391" cy="70" fill="var(--bg2)" r="5"></circle><path d="M49 144h12v9H49zM419 144h12v9h-12z"></path></g><g fill="var(--text3)" font-family="monospace" font-size="8" letter-spacing="1"><text x="27" y="187">ENDPOINTS</text><text x="397" y="187">DEFENSE</text><text x="208" y="270">TRUST BY DESIGN</text></g></svg></div><div class="signal-bottom"><span>CURRENTLY AT<br/><strong>Vanderbilt Health / CTG</strong></span><span>NASHVILLE, TN<br/><strong>IT → Cybersecurity</strong></span></div></div>
-<details class="terminal"><summary>~/chance/profile.sh <span style="float:right;color:var(--accent)">Inspect profile +</span></summary>
-<div class="terminal-bar">
-<div class="dot dot-red"></div><div class="dot dot-amber"></div><div class="dot dot-green"></div>
-<span class="terminal-label">bash — chance@darkfire:~</span>
-</div>
-<div class="terminal-body">
-<div><span class="t-prompt">chance@darkfire</span><span class="t-cmd">:~$</span> whoami --verbose</div>
-<div> </div>
-<div><span class="t-key">name</span><span class="t-arrow">→</span><span class="t-val">Chance Cummings</span></div>
-<div><span class="t-key">role</span><span class="t-arrow">→</span><span class="t-val">IT Field Tech (CTG) @ VUMC — Refresh Team</span></div>
-<div><span class="t-key">started</span><span class="t-arrow">→</span><span class="t-val">March 4, 2026</span></div>
-<div><span class="t-key">sites</span><span class="t-arrow">→</span><span class="t-val">Nashville · Clarksville · Tullahoma</span></div>
-<div><span class="t-key">goLives</span><span class="t-arrow">→</span><span class="t-val">Neuro SD x2 · EMU · 4–5 backfills</span></div>
-<div><span class="t-key">deployed</span><span class="t-arrow">→</span><span class="t-val">100+ workstations · WOW carts · 32+ iOS</span></div>
-<div><span class="t-key">imaging</span><span class="t-arrow">→</span><span class="t-val">32-port KVM/PXE · WinPE+WIM · manual OU</span></div>
-<div><span class="t-key">mdm</span><span class="t-arrow">→</span><span class="t-val">Intune · ABM · floor-specific profiles</span></div>
-<div><span class="t-key">certs</span><span class="t-arrow">→</span><span class="t-val">A+ · Network+</span> <span class="t-amber">| Security+ [WIP]</span></div>
-<div><span class="t-key">brand</span><span class="t-arrow">→</span><span class="t-val">darkfiresecurity.com</span></div>
-<div><span class="t-key">status</span><span class="t-arrow">→</span><span class="t-green">AVAILABLE FOR OPPORTUNITIES ●</span></div>
-<div> </div>
-<div><span class="t-prompt">chance@darkfire</span><span class="t-cmd">:~$</span> <span class="t-cursor"></span></div>
-</div>
-</details>
-<div class="hero-caption">Hands-on experience. Security-minded execution.</div></div>
-</section><div aria-label="Experience highlights" class="proof-strip"><div class="proof-item"><strong>100+</strong><span>CLINICAL ENDPOINTS DEPLOYED</span></div><div class="proof-item"><strong>32+</strong><span>iOS DEVICES PROVISIONED</span></div><div class="proof-item"><strong>12+</strong><span>SECURITY TOOLS / PLATFORMS</span></div><div class="proof-item"><strong>A+ / N+</strong><span>COMPTIA CERTIFIED</span></div></div>
-<hr class="divider"/>
+
+<!-- WHY -->
+<section aria-labelledby="why-h">
+  <div class="container why-grid">
+    <div class="reveal">
+      <div class="eyebrow">What I bring</div>
+      <h2 class="h2" id="why-h">Reliable in a live hospital. Curious about how it breaks.</h2>
+      <p class="lede">I came to IT from trucking, landscaping, and farm work. That background shows up as showing up: finishing the job, talking to the people on the floor, and writing down what I learned.</p>
+    </div>
+    <div class="why-list">
+      <div class="why-item reveal"><div class="why-num">01</div><div><h3>Calm on clinical floors</h3><p>Go-lives, backfills, and swaps on units with active patients, including a pediatric heart unit and an epilepsy monitoring reading room. I plan around clinical work, not the other way around.</p></div></div>
+      <div class="why-item reveal" style="--i:1"><div class="why-num">02</div><div><h3>I find what the ticket didn't say</h3><p>Located carts no ticket described, a laptop offline since 2024, and closed a multi-site visit six other technicians hadn't finished, by walking floors and asking the people who use the equipment.</p></div></div>
+      <div class="why-item reveal" style="--i:2"><div class="why-num">03</div><div><h3>Security-minded, and I build things</h3><p>Phishing trainers, header analyzers, OSINT and DFIR utilities, a PowerShell assessment kit, and an Active Directory home lab. Hands-on practice behind the certifications.</p></div></div>
+    </div>
+  </div>
+</section>
+
 <!-- EXPERIENCE -->
-<section id="experience" style="background:var(--bg);">
-<div class="container">
-<div class="section-tag">01 / Experience</div>
-<h2 class="section-title">Where I've worked</h2>
-<p class="section-sub">Field-tested across healthcare enterprise IT, logistics, retail IT, and my own ventures.</p>
-<div class="exp-list">
-<!-- VUMC -->
-<div class="exp-item reveal">
-<div class="exp-meta">
-<div class="exp-num">01</div>
-<div class="exp-period">Mar 2026 – Present</div>
-<div class="exp-location">Nashville · Clarksville · Tullahoma, TN</div>
-</div>
-<div class="exp-content">
-<div class="exp-role">IT Field Service Technician — Refresh Team</div>
-<div class="exp-company">Vanderbilt University Medical Center (VUMC)</div>
-<div class="exp-subtitle">CTG (Clinical Technology Group) Contract · Healthcare Enterprise IT · HIPAA Environment · Multi-Site</div>
-<div class="golive-strip">
-<span class="golive-pill">Neuro Step Down x2</span>
-<span class="golive-pill">EMU Reading Room</span>
-<span class="golive-pill">4–5 Backfill Go-Lives</span>
-<span class="golive-pill">100+ Endpoints</span>
-<span class="golive-pill">32+ iOS Devices</span>
-<span class="golive-pill">32-Port PXE Imaging</span>
-<span class="golive-pill">Multi-Site Autonomous Visits</span>
-<span class="golive-pill">Sole-Machine Specialty Software Install</span>
-</div>
-<ul class="exp-bullets">
-<li class="highlight">Remotely installed and configured <strong>Philips Holter monitoring software</strong> on a replacement AWS (acquisition workstation) — the <strong>only computer in the unit certified and capable of running that software</strong> — restoring the unit's sole cardiac data-acquisition path with zero disruption to active patient monitoring.</li>
-<li>Transitioned onto CTG's <strong>Refresh Team</strong>, taking on imaging, wiping, and redeployment of Windows 10 machines and WOW carts across multiple sites including Clarksville and Tullahoma — remained hourly through the shift.</li>
-<li>Performed a live <strong>network switch swap and port remap</strong> and ran <strong>32-port KVM/PXE imaging</strong> (WinPE + WIM, manual OS and OU selection, no SCCM) during a full-day refresh deployment.</li>
+<section class="alt" id="experience" aria-labelledby="exp-h">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="eyebrow">01 · Experience</div>
+      <h2 class="h2" id="exp-h">Where I've worked</h2>
+      <p class="lede">Healthcare enterprise IT, my own security consultancy, small-business IT, and commercial logistics.</p>
+    </div>
 
+    <article class="job">
+      <div class="job-meta reveal">
+        <div class="job-dates">Mar 2026 – Present</div>
+        <div class="job-loc">Nashville · Clarksville · Tullahoma, TN</div>
+        <span class="job-tag">Current role</span>
+      </div>
+      <div>
+        <div class="reveal">
+          <h3>IT Field Service Technician, Refresh Team</h3>
+          <div class="job-co">Vanderbilt University Medical Center</div>
+          <div class="job-ctx">CTG contract · Healthcare enterprise IT · HIPAA environment · Multi-site</div>
+        </div>
+        <div class="golives reveal" aria-label="Go-lives and scope">
+          <span>Neuro Step Down ×2</span><span>EMU Reading Room</span><span>4–5 backfill go-lives</span><span>32-port PXE imaging</span><span>Intune + Apple Business Manager</span>
+        </div>
 
+        <div class="stories">
+          <div class="story reveal">
+            <div>
+              <div class="story-kicker">Highlight</div>
+              <h4>Restored a unit's only cardiac data-acquisition path</h4>
+              <p>Remotely installed and configured Philips Holter monitoring software on a replacement acquisition workstation, the only computer in the unit certified to run it. Coordinated around active patient monitoring the whole way.</p>
+            </div>
+            <div class="story-out">Result: zero disruption to patient monitoring</div>
+          </div>
+          <div class="story reveal" style="--i:1">
+            <div class="story-kicker">Ownership</div>
+            <h4>Closed a multi-site visit six technicians hadn't</h4>
+            <p>Desktop swaps, rename scripting, shared drive mapping, forced updates, and full Pegasus CI asset records, end to end and unsupervised.</p>
+          </div>
+          <div class="story reveal" style="--i:2">
+            <div class="story-kicker">Troubleshooting</div>
+            <h4>Tracked down hardware no ticket described</h4>
+            <p>Found two failing WOW cart units by interviewing nurses, pulled the IP over Bomgar, and confirmed location against the Cisco Prime access-point map before swapping.</p>
+          </div>
+        </div>
 
+        <div class="groups">
+          <div class="group reveal">
+            <h5>Imaging &amp; deployment</h5>
+            <ul class="bullets">
+              <li>Provisioned and deployed <strong>100+ clinical workstations and WOW carts</strong> across multiple floors, from imaging to floor-ready.</li>
+              <li>Ran <strong>32-port KVM/PXE imaging</strong> (WinPE + WIM, manual OS and OU selection, no SCCM) and performed a live <strong>network switch swap and port remap</strong> during a full-day refresh.</li>
+              <li>Wiped, reimaged, and redeployed Windows machines and WOW carts across <strong>Nashville, Clarksville, and Tullahoma</strong>.</li>
+            </ul>
+          </div>
+          <div class="group reveal" style="--i:1">
+            <h5>MDM &amp; mobile</h5>
+            <ul class="bullets">
+              <li>Provisioned <strong>32+ iOS devices via Intune and Apple Business Manager</strong>, including Radiology-specific configurations.</li>
+              <li>Built and pushed <strong>floor-specific Intune configuration profiles</strong> matched to each unit's clinical workflow.</li>
+              <li>Built <strong>cellular charge-nurse iPhone profiles</strong> with distinct APN configuration and policy, separate from Wi-Fi-only devices.</li>
+            </ul>
+          </div>
+          <div class="group reveal">
+            <h5>Clinical go-lives</h5>
+            <ul class="bullets">
+              <li>Supported full go-lives for <strong>two Neuro Step Down units</strong>: device deployment, network validation, and on-site support through cutover.</li>
+              <li>Worked with a specialized IT group to install and commission <strong>epilepsy monitoring equipment in an EMU reading room</strong>, then supported its go-live.</li>
+              <li>Executed <strong>4–5 backfill moves</strong> with go-lives, adapting to last-minute scope changes; swapped a digital status board on a pediatric heart unit during active use.</li>
+            </ul>
+          </div>
+          <div class="group reveal" style="--i:1">
+            <h5>Documentation &amp; security</h5>
+            <ul class="bullets">
+              <li>Authored <strong>SOP-ITS-001</strong>, an iOS MDM provisioning runbook; became the team's go-to for MDM workflows after a senior technician left.</li>
+              <li>Used <strong>PowerShell</strong> to locate IPs on restricted machines and documented how GPO and Intune compliance correctly blocked privilege escalation.</li>
+              <li>Keeps <strong>Pegasus CI</strong> and the team tracker current after every swap; troubleshoots <strong>VMware Horizon VDI</strong> sessions; follows HIPAA/PHI device handling throughout.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </article>
 
+    <article class="job compact">
+      <div class="job-meta reveal"><div class="job-dates">2024 – Present</div><div class="job-loc">Middle Tennessee</div></div>
+      <div class="reveal">
+        <h3>Founder &amp; Security Consultant</h3>
+        <div class="job-co">Dark Fire Security</div>
+        <div class="job-ctx">Cybersecurity consulting for small businesses, tradespeople, and farms</div>
+        <ul class="bullets">
+          <li>Built the brand, website, and service offering end to end; packaged a tiered <strong>Business Security Checkup</strong> using a trades-inspection analogy non-technical owners already trust.</li>
+          <li>Shipped <strong>12+ security tools</strong>, including <strong>PhishGuard</strong> (phishing simulation trainer) and the <strong>Wave 1 Assessment Toolkit</strong>, five USB-portable PowerShell WPF tools for on-site assessments.</li>
+          <li>Published the <strong>Zero-Trust Proximity Protocol</strong>, an RFC-style spec and whitepaper on LAN discovery exposure, with an interactive demo.</li>
+        </ul>
+      </div>
+    </article>
 
+    <article class="job compact">
+      <div class="job-meta reveal"><div class="job-dates">2024 – Present</div><div class="job-loc">Ashland City, TN</div></div>
+      <div class="reveal">
+        <h3>IT Technician (Contract)</h3>
+        <div class="job-co">A1 Pawn Shop</div>
+        <div class="job-ctx">Break-fix · Retail IT · Data destruction</div>
+        <ul class="bullets">
+          <li>Diagnosed and repaired laptops and desktops with boot failures, OS corruption, and hardware faults.</li>
+          <li>Performed secure data destruction with <strong>ShredOS</strong>, including verification certificates and chain-of-custody records.</li>
+          <li>Built a custom analytics dashboard for inventory and sales data.</li>
+        </ul>
+      </div>
+    </article>
 
+    <article class="job compact">
+      <div class="job-meta reveal"><div class="job-dates">2023 – Present</div><div class="job-loc">Ashland City, TN</div></div>
+      <div class="reveal">
+        <h3>Owner / Operator</h3>
+        <div class="job-co">Double C Solutions, LLC</div>
+        <div class="job-ctx">Small-business IT · Web development</div>
+        <ul class="bullets">
+          <li>Builds and deploys websites for local small businesses through a Claude → GitHub → Vercel pipeline.</li>
+          <li>Handles scheduling, invoicing, client communication, and delivery alongside full-time work.</li>
+        </ul>
+      </div>
+    </article>
 
-
-
-
-
-
-
-
-
-
-</ul><details class="experience-more"><summary>Explore 16 more contributions</summary><ul class="exp-bullets"><li>Independently resolved a <strong>multi-site visit that six other technicians had failed to complete</strong> — desktop swaps, computer-rename scripting, shared drive mapping, forced Windows updates, and full <strong>Pegasus CI</strong> asset record management, end to end and unsupervised.</li><li>Diagnosed and swapped <strong>two WOW cart CWS units</strong>: tracked the affected carts down by walking the floor and interviewing nurses directly (no ticket had the info), pulled the device IP via <strong>Bomgar</strong> remote session, then cross-referenced it against the <strong>Cisco Prime</strong> access-point map to physically locate and confirm the hardware before swap.</li><li>Swapped a <strong>digital status board on a pediatric heart unit</strong>, coordinating around active clinical use on the floor.</li><li>Located an <strong>untracked laptop offline since 2024</strong> that no other technician could find, by leaving the desk and physically tracking it down through staff conversations — closed a stale asset gap in inventory.</li><li>Maintains disciplined documentation habits: updates the team tracking <strong>spreadsheet</strong> and <strong>Pegasus CI</strong> records after every swap, install, and asset move.</li><li>Supported full floor go-lives for <strong>two Neuro Step Down units</strong> — coordinating device deployment, network validation, and on-site technical support through cutover on each floor.</li><li>Collaborated cross-team with a specialized IT group to install and commission <strong>epilepsy monitoring equipment in an EMU reading room</strong>, then supported the go-live of that clinical environment.</li><li>Executed <strong>4–5 additional backfill moves with associated go-lives</strong>, providing extended on-site support through each transition and adapting to last-minute scope changes in a live clinical environment.</li><li>Provisioned and deployed <strong>100+ clinical workstations and WOW (Workstation on Wheels) carts</strong> across multiple floors — managed full device lifecycle from imaging through floor-ready deployment.</li><li>Engineered and pushed <strong>floor-specific MDM configuration profiles via Microsoft Intune</strong>, tailoring policies to each unit's clinical workflow requirements.</li><li>Built and deployed <strong>specialty Intune profiles for charge nurse iPhones</strong> requiring cellular connectivity — distinct APN configuration and policy enforcement from standard Wi-Fi-only device profiles.</li><li>Provisioned <strong>32+ iOS devices via Intune and Apple Business Manager (ABM)</strong> including Radiology-specific configurations and charge nurse cellular profiles.</li><li>Deployed and troubleshot <strong>VMware Horizon VDI</strong> sessions across clinical workstations; managed asset records in <strong>Pegasus CI (CMDB)</strong> and tracked work through <strong>ServiceNow</strong>.</li><li>Authored <strong>SOP-ITS-001</strong> — a formal iOS MDM provisioning runbook; became the de-facto institutional knowledge source for MDM workflows after senior technician departure.</li><li>Used <strong>PowerShell</strong> to locate IP addresses on restricted "Hugs machines" and documented layered security controls (GPO + Intune compliance) that correctly prevented privilege escalation — submitted as a configuration security analysis.</li><li>Applied HIPAA-aware device handling and PHI protocols throughout all field work in a regulated healthcare environment.</li></ul></details>
-</div>
-</div>
-<!-- Dark Fire -->
-<div class="exp-item reveal">
-<div class="exp-meta">
-<div class="exp-num">02</div>
-<div class="exp-period">2024 – Present</div>
-<div class="exp-location">Middle Tennessee</div>
-</div>
-<div class="exp-content">
-<div class="exp-role">Founder &amp; Security Consultant</div>
-<div class="exp-company">Dark Fire Security</div>
-<div class="exp-subtitle">darkfiresecurity.com · Cybersecurity Consulting · SMB &amp; Trades Focus</div>
-<ul class="exp-bullets">
-<li>Founded cybersecurity consultancy serving small businesses, tradespeople, and farms across Middle Tennessee — built brand, website, and full service offering end to end.</li>
-<li>Shipped <strong>Wave 1 Assessment Toolkit</strong>: five PowerShell WPF GUI tools (Password Audit Scanner, WiFi Security Checker, USB Device History Viewer, Open Ports Snapshot, Phishing Email Header Analyzer) — USB-portable for on-site SMB assessments.</li>
-<li>Built and deployed <strong>PhishGuard</strong> (live: phishguard-bay.vercel.app), an interactive phishing simulation trainer with active hunt-the-tells mechanic, Gauntlet mode, and cross-session mastery tracking.</li>
-
-
-
-
-</ul><details class="experience-more"><summary>Explore 4 more contributions</summary><ul class="exp-bullets"><li>Developed and deployed: <strong>QR Code Toolkit</strong>, <strong>EXIF Metadata Tool</strong> (ExifTool GUI Pro), <strong>Steganography Detector</strong>, <strong>DarkChef</strong> (CyberChef-style encoder/decoder), <strong>SUBFIND</strong> (passive DNS enumerator), and <strong>Small Business Cyber Risk Report</strong> intake tool.</li><li>Published original research: <strong>Zero-Trust Proximity Protocol (ZTPP)</strong> — RFC-style spec addressing LAN discovery exposure with whitepaper and interactive demo.</li><li>Packaged the "Business Security Checkup" as a tiered service offering ($299 / $899 / $149/mo) using a trades-inspection analogy for non-technical clients.</li><li>Built and deployed client websites for: Wade King Construction, Sunshine Electric LLC, Beyond Drain Solutions, Defiant Machine Works, A1 Pawn Shop (analytics dashboard), tape2dvdonline.com.</li></ul></details>
-</div>
-</div>
-<!-- Double C -->
-<div class="exp-item reveal">
-<div class="exp-meta">
-<div class="exp-num">03</div>
-<div class="exp-period">2023 – Present</div>
-<div class="exp-location">Ashland City, TN</div>
-</div>
-<div class="exp-content">
-<div class="exp-role">Owner / Operator</div>
-<div class="exp-company">Double C Solutions, LLC</div>
-<div class="exp-subtitle">Small Business IT · Web Development · Client Services</div>
-<ul class="exp-bullets">
-<li>Built and deployed professional websites for local tradespeople and small businesses across Middle Tennessee using a Claude → GitHub → Vercel pipeline.</li>
-<li>Managed scheduling, invoicing, client communication, and service delivery alongside full-time employment.</li>
-</ul>
-</div>
-</div>
-<!-- A1 Pawn -->
-<div class="exp-item reveal">
-<div class="exp-meta">
-<div class="exp-num">04</div>
-<div class="exp-period">2024 – Present</div>
-<div class="exp-location">Ashland City, TN</div>
-</div>
-<div class="exp-content">
-<div class="exp-role">IT Technician (Contract)</div>
-<div class="exp-company">A1 Pawn Shop</div>
-<div class="exp-subtitle">Break-Fix · Retail IT · Data Management</div>
-<ul class="exp-bullets">
-<li>Diagnosed and repaired laptops/desktops with boot failures, OS corruption, and hardware faults.</li>
-<li>Executed secure data destruction using <strong>ShredOS</strong> with verification certificates and chain-of-custody documentation.</li>
-<li>Built a custom analytics dashboard for pawnshop inventory and sales data visualization.</li>
-</ul>
-</div>
-</div>
-<!-- UPS -->
-<div class="exp-item reveal">
-<div class="exp-meta">
-<div class="exp-num">05</div>
-<div class="exp-period">Jul 2021 – 2023</div>
-<div class="exp-location">Nashville, TN</div>
-</div>
-<div class="exp-content">
-<div class="exp-role">Feeder Operator / CDL Driver</div>
-<div class="exp-company">UPS</div>
-<div class="exp-subtitle">CDL Class A · Commercial Logistics</div>
-<ul class="exp-bullets">
-<li>Operated commercial vehicles in a high-pressure logistics environment with a strong safety record.</li>
-<li>Coordinated with dispatch to meet strict deadlines in fast-paced hub operations.</li>
-</ul>
-</div>
-</div>
-</div>
-</div>
+    <article class="job compact">
+      <div class="job-meta reveal"><div class="job-dates">Jul 2021 – 2023</div><div class="job-loc">Nashville, TN</div></div>
+      <div class="reveal">
+        <h3>Feeder Operator / CDL Class A Driver</h3>
+        <div class="job-co">UPS</div>
+        <ul class="bullets">
+          <li>Operated commercial vehicles on tight hub deadlines with a strong safety record, coordinating closely with dispatch.</li>
+        </ul>
+        <p class="before-it">Before UPS: ran my own landscaping business and worked on farms.</p>
+      </div>
+    </article>
+  </div>
 </section>
-<hr class="divider"/>
-<!-- SITES BUILT -->
-<section id="sites" style="background:var(--bg2);">
-<div class="container">
-<div class="section-tag">02 / Sites &amp; Apps Built</div>
-<h2 class="section-title">Built to be used.</h2>
-<p class="section-sub">Security tools, practical utilities, and digital experiences. Explore the work, then take a closer look.</p>
-<div class="project-toolbar"><div aria-label="Filter projects" class="filters" role="group"><button aria-pressed="true" class="filter" data-filter="all">All projects</button><button aria-pressed="false" class="filter" data-filter="security">Security</button><button aria-pressed="false" class="filter" data-filter="web">Web &amp; brand</button></div><input aria-label="Search projects" class="project-search" placeholder="Search projects…" type="search"/></div><p aria-live="polite" class="project-count" role="status"></p><div class="sites-grid">
-<div class="site-card reveal" data-category="web" onmousemove="spotlight(event,this)">
-<div class="site-category">Personal Brand · Live</div>
-<div class="site-icon">DF</div>
-<div class="site-name">Dark Fire Security</div>
-<div class="site-desc">Full cybersecurity consulting site — branded tool pages, contact form, ebook download, service tiers, and links to all deployed tools. Designed, built, and maintained personally.</div>
-<div class="site-stack"><span class="tag">HTML/CSS/JS</span><span class="tag">Formspree</span><span class="tag">GitHub Pages</span></div>
-<a class="site-link" href="https://darkfiresecurity.com" rel="noopener" target="_blank">darkfiresecurity.com <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
-</div>
-<div class="site-card reveal" data-category="web" onmousemove="spotlight(event,this)">
-<div class="site-category">Personal Portfolio · Live</div>
-<div class="site-icon">CC</div>
-<div class="site-name">chancecummings.com</div>
-<div class="site-desc">This site — full resume/portfolio with terminal aesthetic, dark/light mode, cert tracking, project showcase, and contact. Built and iterated personally.</div>
-<div class="site-stack"><span class="tag">HTML/CSS/JS</span><span class="tag">Vercel</span><span class="tag">Custom Design</span></div>
-<a class="site-link" href="https://chancecummings.com" rel="noopener" target="_blank">chancecummings.com <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
-</div>
-<div class="site-card reveal" data-category="security" onmousemove="spotlight(event,this)">
-<div class="site-category">Security Tool · Live</div>
-<div class="site-icon">&gt;_</div>
-<div class="site-name">DARKFIRE PENTEST</div>
-<div class="site-desc">Mobile-first penetration testing toolkit for ethical hackers, red teamers, and security consultants. Features recon modules, web assessment tools, forensic analysis, session tracking, and exportable reports. Auth-gated, full-stack app on base44.</div>
-<div class="site-stack"><span class="tag">Base44</span><span class="tag">Full-Stack</span><span class="tag">Auth</span><span class="tag">Reports</span></div>
-<a class="site-link" href="https://dark-fire-field.base44.app" rel="noopener" target="_blank">dark-fire-field.base44.app <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
-</div>
-<div class="site-card reveal" data-category="security" onmousemove="spotlight(event,this)">
-<div class="site-category">OSINT Tool · Live</div>
-<div class="site-icon">◎</div>
-<div class="site-name">WHOISVAULT</div>
-<div class="site-desc">Domain · IP · ASN · Geolocation intelligence tool. Pulls WHOIS registration data, resolves IPs, queries ASN/network range, and maps geolocation coordinates. Three live APIs, four modules, JSON/TXT export. Part of the Dark Fire Intelligence Suite.</div>
-<div class="site-stack"><span class="tag">OSINT</span><span class="tag">RDAP</span><span class="tag">ip-api</span><span class="tag">Vercel</span></div>
-<a class="site-link" href="https://who-is-vault.vercel.app" rel="noopener" target="_blank">who-is-vault.vercel.app <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
-</div>
-<div class="site-card reveal" data-category="security" onmousemove="spotlight(event,this)">
-<div class="site-category">Security Tool · Live</div>
-<div class="site-icon">⌖</div>
-<div class="site-name">HEADHUNTER</div>
-<div class="site-desc">HTTP Security Header Intelligence Analyzer. Runs 15 automated checks against any public URL, calculates a threat score and security grade, surfaces missing headers and misconfigurations, and exports a full findings report. All analysis runs locally in-browser.</div>
-<div class="site-stack"><span class="tag">Header Analysis</span><span class="tag">15 Checks</span><span class="tag">Vercel</span><span class="tag">No Backend</span></div>
-<a class="site-link" href="https://headhunter-beige.vercel.app" rel="noopener" target="_blank">headhunter-beige.vercel.app <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
-</div>
-<div class="site-card reveal" data-category="security" onmousemove="spotlight(event,this)">
-<div class="site-category">Security Awareness · Live</div>
-<div class="site-icon">@</div>
-<div class="site-name">PhishGuard</div>
-<div class="site-desc">Interactive phishing simulation trainer with a "hunt-the-tells" mechanic. 12+ scenarios across email, SMS, QR quishing, calendar-invite, and vishing. Gauntlet mode, cross-session mastery tracking, and per-element feedback on reveal.</div>
-<div class="site-stack"><span class="tag">Vanilla JS</span><span class="tag">Vercel</span><span class="tag">No Dependencies</span></div>
-<a class="site-link" href="https://phishguard-bay.vercel.app" rel="noopener" target="_blank">phishguard-bay.vercel.app <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
-</div>
-<div class="site-card reveal" data-category="security" onmousemove="spotlight(event,this)">
-<div class="site-category">DFIR Tool · Live</div>
-<div class="site-icon">{ }</div>
-<div class="site-name">DarkChef</div>
-<div class="site-desc">CyberChef-style data transformation toolkit for encoding, decoding, hashing, and IR-style data manipulation workflows. Built for SOC and DFIR use cases — runs entirely in the browser.</div>
-<div class="site-stack"><span class="tag">DFIR</span><span class="tag">SOC</span><span class="tag">Cloud Run</span></div>
-<a class="site-link" href="https://darkchef-professional-data-alchemy-1044572571760.us-west1.run.app" rel="noopener" target="_blank">Open DarkChef <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
-</div>
-<div class="site-card reveal" data-category="security" onmousemove="spotlight(event,this)">
-<div class="site-category">Consulting Tool · Live</div>
-<div class="site-icon">▤</div>
-<div class="site-name">Small Business Risk Report</div>
-<div class="site-desc">Client intake and risk scoring flow that generates a structured security posture report for small businesses. Designed for non-technical stakeholders — plain-English findings with actionable recommendations.</div>
-<div class="site-stack"><span class="tag">Consulting</span><span class="tag">Risk Scoring</span><span class="tag">Cloud Run</span></div>
-<a class="site-link" href="https://small-business-security-intake-risk-report-293799863337.us-west1.run.app" rel="noopener" target="_blank">Open Tool <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
-</div>
-</div><p class="empty-state" hidden="">No matching projects. Try another search or category.</p>
-</div>
+
+<!-- PROJECTS -->
+<section id="projects" aria-labelledby="proj-h">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="eyebrow">02 · Projects</div>
+      <h2 class="h2" id="proj-h">Security tools I've built and shipped</h2>
+      <p class="lede">Live, clickable, and built for real defensive use under the Dark Fire Security brand.</p>
+    </div>
+
+    <div class="bento">
+      <div class="card span-4 reveal" data-ping="https://phishguard-bay.vercel.app">
+        <div class="card-feature">
+          <div class="card-body">
+            <div class="card-top"><span class="card-cat">Security awareness</span><span class="live">Live</span></div>
+            <h3>PhishGuard</h3>
+            <p>A phishing simulation trainer with a hunt-the-tells mechanic. 12+ scenarios across email, SMS, QR quishing, calendar invites, and vishing, with Gauntlet mode, cross-session mastery tracking, and per-element feedback.</p>
+            <div class="tags"><span>Vanilla JS</span><span>No dependencies</span><span>Vercel</span></div>
+            <a class="card-link" href="https://phishguard-bay.vercel.app" target="_blank" rel="noopener"><span>Play the full trainer</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+          <div class="mock" id="phish" aria-labelledby="phish-title">
+            <div class="mock-head"><span id="phish-title">Try it: find the 4 tells</span><span class="mock-score" aria-live="polite"><b>0</b>/4</span></div>
+            <div class="mock-row"><b>From</b><span>IT Support &lt;help@<button type="button" class="tell" data-why="Look-alike domain. Your real IT team sends from your company's own domain.">it-helpdesk-verify.co</button>&gt;</span></div>
+            <div class="mock-row"><b>Subject</b><span><button type="button" class="tell" data-why="All-caps urgency is pressure to act before you think.">URGENT:</button> Password expires today</span></div>
+            <div class="mock-body">Your account will be <button type="button" class="tell" data-why="A one-hour deadline is a manufactured threat. Real lockouts don't come with countdowns.">locked in 1 hour</button>. Verify your credentials now to keep access.
+              <div class="mock-cta"><button type="button" class="tell tell-btn" data-why="The button points to hxxp://it-helpdesk-verify.co/login, an outside site asking for your password.">Verify account</button></div>
+            </div>
+            <p class="mock-why" aria-live="polite">Tap anything that looks off.</p>
+            <div class="mock-foot"><div class="mock-meter"><i></i></div><button type="button" class="mock-reset">Reset</button></div>
+          </div>
+        </div>
+      </div>
+
+      <a class="card span-2 reveal" style="--i:1" href="https://headhunter-beige.vercel.app" target="_blank" rel="noopener">
+        <div class="card-top"><span class="card-cat">Web security</span><span class="live">Live</span></div>
+        <h3>HEADHUNTER</h3>
+        <p>HTTP security header analyzer. Runs 15 checks against any public URL, scores it, and exports a findings report. All analysis runs in the browser.</p>
+        <div class="card-link"><span>headhunter-beige.vercel.app</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+      </a>
+
+      <a class="card span-2 reveal" href="https://who-is-vault.vercel.app" target="_blank" rel="noopener">
+        <div class="card-top"><span class="card-cat">OSINT</span><span class="live">Live</span></div>
+        <h3>WHOISVAULT</h3>
+        <p>Domain, IP, ASN, and geolocation intelligence. Pulls RDAP registration data and network ranges across three live APIs, with JSON/TXT export.</p>
+        <div class="card-link"><span>who-is-vault.vercel.app</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+      </a>
+
+      <a class="card span-2 reveal" style="--i:1" href="https://dark-fire-field.base44.app" target="_blank" rel="noopener">
+        <div class="card-top"><span class="card-cat">Pentest toolkit</span><span class="live">Live</span></div>
+        <h3>DARKFIRE PENTEST</h3>
+        <p>Mobile-first, auth-gated toolkit with recon, web assessment, and forensic modules, session tracking, and exportable reports.</p>
+        <div class="card-link"><span>dark-fire-field.base44.app</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+      </a>
+
+      <a class="card span-2 reveal" style="--i:2" href="https://darkchef-professional-data-alchemy-1044572571760.us-west1.run.app" target="_blank" rel="noopener">
+        <div class="card-top"><span class="card-cat">DFIR</span><span class="live">Live</span></div>
+        <h3>DarkChef</h3>
+        <p>CyberChef-style encoding, decoding, and hashing workbench for SOC and incident-response data handling.</p>
+        <div class="card-link"><span>Open DarkChef</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+      </a>
+
+      <a class="card span-3 reveal" href="https://small-business-security-intake-risk-report-293799863337.us-west1.run.app" target="_blank" rel="noopener">
+        <div class="card-top"><span class="card-cat">Consulting</span><span class="live">Live</span></div>
+        <h3>Small Business Risk Report</h3>
+        <p>Client intake and risk scoring that produces a plain-English security posture report for non-technical owners, with prioritized recommendations.</p>
+        <div class="tags"><span>Risk scoring</span><span>Cloud Run</span></div>
+        <div class="card-link"><span>Open the tool</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+      </a>
+
+      <a class="card span-3 reveal" style="--i:1" href="https://darkfiresecurity.com" target="_blank" rel="noopener">
+        <div class="card-top"><span class="card-cat">Brand site</span><span class="live">Live</span></div>
+        <h3>darkfiresecurity.com</h3>
+        <p>The consultancy site: service tiers, tool pages, contact form, and free small-business security eBook. Designed and maintained myself.</p>
+        <div class="tags"><span>HTML/CSS/JS</span><span>Formspree</span><span>GitHub Pages</span></div>
+        <div class="card-link"><span>darkfiresecurity.com</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+      </a>
+    </div>
+
+    <div class="more">
+      <div class="more-head reveal"><h3>More from the toolkit</h3><a href="https://github.com/jazzy216" target="_blank" rel="noopener">GitHub →</a></div>
+      <div class="tool-list">
+        <div class="tool-row reveal"><div><h4>Wave 1 Assessment Toolkit <em>PowerShell</em></h4><p>Five WPF tools on a USB stick: password audit, Wi-Fi check, USB history, open ports, email header analysis.</p></div><a href="https://github.com/jazzy216" target="_blank" rel="noopener">GitHub</a></div>
+        <div class="tool-row reveal"><div><h4>FIELDCRAFT SOC Platform</h4><p>53 spaced-repetition cards, 14 triage scenarios, and MITRE ATT&amp;CK-mapped labs.</p></div><a href="https://darkfiresecurity.com" target="_blank" rel="noopener">View</a></div>
+        <div class="tool-row reveal"><div><h4>ExifTool GUI Pro</h4><p>EXIF read, write, and strip with GPS mapping, plus XMP/IPTC/COM segment removal.</p></div><a href="https://darkfiresecurity.com" target="_blank" rel="noopener">View</a></div>
+        <div class="tool-row reveal"><div><h4>Image Steganography Tool</h4><p>LSB embed and extract with optional AES-256-GCM via WebCrypto. No libraries.</p></div><a href="https://darkfiresecurity.com" target="_blank" rel="noopener">View</a></div>
+        <div class="tool-row reveal"><div><h4>SUBFIND</h4><p>Passive DNS subdomain enumeration for attack-surface mapping.</p></div><a href="https://darkfiresecurity.com" target="_blank" rel="noopener">View</a></div>
+        <div class="tool-row reveal"><div><h4>Secure File Shredder <em>Python</em></h4><p>Multi-pass overwrite (DoD 3-pass to Gutmann), fsync per pass, filename obscuring.</p></div><a href="https://github.com/jazzy216" target="_blank" rel="noopener">GitHub</a></div>
+        <div class="tool-row reveal"><div><h4>QR Code Toolkit</h4><p>Generate and scan Text/URL, Wi-Fi, and vCard codes. Single file, zero dependencies.</p></div><a href="https://darkfiresecurity.com" target="_blank" rel="noopener">View</a></div>
+        <div class="tool-row reveal"><div><h4>PyForge AI Sandbox</h4><p>Cloud-hosted Python environment for scripting labs and automation prototypes.</p></div><a href="https://pyforge-ai-advanced-python-sandbox-810187719410.us-west1.run.app/" target="_blank" rel="noopener">Open</a></div>
+        <div class="tool-row reveal"><div><h4>Zero-Trust Proximity Protocol <em>Research</em></h4><p>RFC-style spec, whitepaper, and demo on LAN discovery exposure.</p></div><a href="https://darkfiresecurity.com" target="_blank" rel="noopener">Read</a></div>
+      </div>
+    </div>
+  </div>
 </section>
-<hr class="divider"/>
-<!-- DARK FIRE TOOLS -->
-<section id="tools" style="background:var(--bg);">
-<div class="container">
-<div class="tools-header">
-<div class="section-tag" style="margin-bottom:0;">03 / Dark Fire Security Tools</div>
-<a class="tools-brand-link" href="https://darkfiresecurity.com" rel="noopener" target="_blank">darkfiresecurity.com →</a>
-</div>
-<h2 class="section-title">Security tools I've shipped</h2>
-<p class="section-sub">Live platforms, browser-based utilities, and PowerShell tooling — all built under the Dark Fire Security brand for real defensive use.</p>
-<div class="tools-grid">
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">PhishGuard</div>
-<div class="tool-badge live">LIVE</div>
-</div>
-<div class="tool-desc">Interactive phishing simulation trainer with an active "hunt-the-tells" mechanic. 12+ scenarios across email, SMS, QR quishing, calendar-invite, and vishing. Gauntlet mode, cross-session mastery tracking, and per-element feedback. Built in vanilla HTML/JS, deployed to Vercel.</div>
-<div class="tool-tags"><span class="tag">Security Awareness</span><span class="tag">Training</span><span class="tag">Vercel</span></div>
-<a class="tool-link" href="https://phishguard-bay.vercel.app" rel="noopener" target="_blank">phishguard-bay.vercel.app →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">QR Code Toolkit</div>
-<div class="tool-badge live">LIVE</div>
-</div>
-<div class="tool-desc">Self-contained browser tool for generating and scanning QR codes. Supports Text/URL, Wi-Fi (SSID/password with special-char escaping), and vCard payloads. Live camera scanning and image upload. Zero dependencies, single HTML file.</div>
-<div class="tool-tags"><span class="tag">Browser Tool</span><span class="tag">No Dependencies</span><span class="tag">Dark Fire</span></div>
-<a class="tool-link" href="https://darkfiresecurity.com" rel="noopener" target="_blank">View on darkfiresecurity.com →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">ExifTool GUI Pro</div>
-<div class="tool-badge live">LIVE</div>
-</div>
-<div class="tool-desc">Full EXIF read/write/strip for JPEG files including GPS coordinate mapping via Leaflet/OpenStreetMap. Custom JPEG segment-level stripper also removes XMP, IPTC, and COM segments. Deployed on Google Cloud Run as a Dark Fire showcase/lead-gen asset, plus a Python desktop GUI (piexif + customtkinter).</div>
-<div class="tool-tags"><span class="tag">DFIR</span><span class="tag">Privacy</span><span class="tag">Cloud Run</span></div>
-<a class="tool-link" href="https://darkfiresecurity.com" rel="noopener" target="_blank">View on darkfiresecurity.com →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">Image Steganography Tool</div>
-<div class="tool-badge live">LIVE</div>
-</div>
-<div class="tool-desc">Dependency-free browser tool using Canvas API and WebCrypto. Embeds/extracts messages via LSB encoding across R/G/B channels with optional AES-256-GCM encryption (PBKDF2). 2-byte magic header prevents false positives. Zero external libraries.</div>
-<div class="tool-tags"><span class="tag">Cryptography</span><span class="tag">Browser</span><span class="tag">Canvas API</span></div>
-<a class="tool-link" href="https://darkfiresecurity.com" rel="noopener" target="_blank">View on darkfiresecurity.com →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">DarkChef</div>
-<div class="tool-badge live">LIVE</div>
-</div>
-<div class="tool-desc">CyberChef-style browser-based data transformation toolkit for encoding, decoding, hashing, and IR-style data manipulation workflows. Built for SOC and DFIR use cases.</div>
-<div class="tool-tags"><span class="tag">DFIR</span><span class="tag">Data Transform</span><span class="tag">SOC</span></div>
-<a class="tool-link" href="https://darkchef-professional-data-alchemy-1044572571760.us-west1.run.app" rel="noopener" target="_blank">Open DarkChef →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">Small Business Risk Report</div>
-<div class="tool-badge live">LIVE</div>
-</div>
-<div class="tool-desc">Client intake and risk scoring flow that outputs a structured security posture report for small businesses. Designed for non-technical stakeholders — plain-English findings, no jargon.</div>
-<div class="tool-tags"><span class="tag">Consulting</span><span class="tag">Risk Assessment</span><span class="tag">SMB</span></div>
-<a class="tool-link" href="https://small-business-security-intake-risk-report-293799863337.us-west1.run.app" rel="noopener" target="_blank">Open Tool →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">Secure File Shredder</div>
-<div class="tool-badge ps">DESKTOP</div>
-</div>
-<div class="tool-desc">Python/customtkinter desktop GUI using multi-pass overwrite (Quick / DoD 3-pass / 7-pass / Gutmann 35-pass), fsync after each pass, random filename obscuring before deletion, recursive folder support, and a SHRED confirmation dialog.</div>
-<div class="tool-tags"><span class="tag">Python</span><span class="tag">Desktop</span><span class="tag">Data Destruction</span></div>
-<a class="tool-link" href="https://github.com/jazzy216" rel="noopener" target="_blank">View on GitHub →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">Wave 1 Assessment Toolkit</div>
-<div class="tool-badge ps">POWERSHELL</div>
-</div>
-<div class="tool-desc">Five PowerShell WPF GUI tools in a USB-portable suite: Password Audit Scanner · WiFi Security Checker · USB Device History Viewer · Open Ports Snapshot · Phishing Email Header Analyzer. Runs from a USB drive during on-site SMB assessments. Plain-English output designed for non-technical clients.</div>
-<div class="tool-tags"><span class="tag">PowerShell WPF</span><span class="tag">USB-Portable</span><span class="tag">SMB Assessments</span></div>
-<a class="tool-link" href="https://github.com/jazzy216" rel="noopener" target="_blank">View on GitHub →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">SUBFIND</div>
-<div class="tool-badge live">LIVE</div>
-</div>
-<div class="tool-desc">Passive DNS subdomain enumerator — discovers subdomains without active scanning, useful for reconnaissance and attack surface mapping during security assessments.</div>
-<div class="tool-tags"><span class="tag">Recon</span><span class="tag">DNS</span><span class="tag">OSINT</span></div>
-<a class="tool-link" href="https://darkfiresecurity.com" rel="noopener" target="_blank">View on darkfiresecurity.com →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">Zero-Trust Proximity Protocol</div>
-<div class="tool-badge" style="background:rgba(168,85,247,.08);border-color:rgba(168,85,247,.2);color:#c084fc;">RESEARCH</div>
-</div>
-<div class="tool-desc">Original security research addressing LAN discovery vulnerabilities. Packaged as an RFC-style specification, SMB-accessible whitepaper, and interactive demo. Published to GitHub and darkfiresecurity.com as a portfolio anchor.</div>
-<div class="tool-tags"><span class="tag">Research</span><span class="tag">Zero Trust</span><span class="tag">RFC-Style</span></div>
-<a class="tool-link" href="https://darkfiresecurity.com" rel="noopener" target="_blank">Read Research →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">FIELDCRAFT SOC Platform</div>
-<div class="tool-badge live">LIVE</div>
-</div>
-<div class="tool-desc">SOC analyst study platform with spaced-repetition flashcards (53 cards), 14 triage scenarios, and MITRE ATT&amp;CK-mapped lab exercises covering reconnaissance, exploitation, post-exploitation, and reporting.</div>
-<div class="tool-tags"><span class="tag">SOC Training</span><span class="tag">Spaced Repetition</span><span class="tag">MITRE ATT&amp;CK</span></div>
-<a class="tool-link" href="https://darkfiresecurity.com" rel="noopener" target="_blank">View on darkfiresecurity.com →</a>
-</div>
-<div class="tool-card reveal">
-<div class="tool-header">
-<div class="tool-name">PyForge AI Sandbox</div>
-<div class="tool-badge live">LIVE</div>
-</div>
-<div class="tool-desc">Cloud-hosted Python execution environment for safe scripting labs, security automation prototyping, and quick experiments. Deployed on Google Cloud Run.</div>
-<div class="tool-tags"><span class="tag">Python</span><span class="tag">Cloud Run</span><span class="tag">Automation</span></div>
-<a class="tool-link" href="https://pyforge-ai-advanced-python-sandbox-810187719410.us-west1.run.app/" rel="noopener" target="_blank">Open Sandbox →</a>
-</div>
-</div>
-</div>
-</section>
-<hr class="divider"/>
-<!-- DARK FIRE BRAND -->
-<section id="darkfire" style="background:var(--bg2);">
-<div class="container">
-<div class="section-tag">04 / Dark Fire Security</div>
-<div class="darkfire-inner">
-<div class="reveal">
-<div class="darkfire-logo">DARK <span>FIRE</span></div>
-<div style="font-size:.75rem;font-family:var(--mono);color:var(--muted);letter-spacing:.1em;margin-bottom:1.25rem;">Faith · Technology · Protection</div>
-<p class="darkfire-desc">Cybersecurity consulting for small businesses, farms, and tradespeople in Middle Tennessee — real security without enterprise-sized budgets. The "Business Security Checkup" brings a trades-inspection analogy that clients already understand and trust.</p>
-<div class="darkfire-services">
-<div class="df-service">
-<div class="df-icon">◇</div>
-<div>
-<div class="df-service-name">Business Security Checkup — $299 / $899 / $149mo</div>
-<div class="df-service-desc">Tiered offering: The Checkup (1 machine + network + report card), The Lockdown (5 machines + on-site remediation), The Watch (quarterly re-checks + priority access).</div>
-</div>
-</div>
-<div class="df-service">
-<div class="df-icon">⌘</div>
-<div>
-<div class="df-service-name">Phishing Simulations &amp; Awareness Training</div>
-<div class="df-service-desc">PhishGuard-powered email triage training and awareness campaigns tailored to non-technical staff.</div>
-</div>
-</div>
-<div class="df-service">
-<div class="df-icon">◎</div>
-<div>
-<div class="df-service-name">Risk Assessments &amp; Policy Guidance</div>
-<div class="df-service-desc">HIPAA awareness, access controls, and security documentation for SMBs that need to look credible to clients and insurers.</div>
-</div>
-</div>
-</div>
-<div style="display:flex;gap:.75rem;flex-wrap:wrap;">
-<a class="btn-primary" href="https://darkfiresecurity.com" rel="noopener" target="_blank">Visit darkfiresecurity.com</a>
-<a class="btn-ghost" download="" href="assets/Cybersecurity Essentials for Small Businesses.pdf">Free eBook</a>
-</div>
-</div>
-<div class="reveal" style="transition-delay:.1s">
-<div class="darkfire-stats">
-<div class="df-stat"><div class="df-stat-num">12+</div><div class="df-stat-label">Tools &amp; Apps Shipped</div></div>
-<div class="df-stat"><div class="df-stat-num">6+</div><div class="df-stat-label">Client Sites Deployed</div></div>
-<div class="df-stat"><div class="df-stat-num">A+</div><div class="df-stat-label">CompTIA Certified</div></div>
-<div class="df-stat"><div class="df-stat-num">Net+</div><div class="df-stat-label">Network+ Certified</div></div>
-<div class="df-stat"><div class="df-stat-num">100+</div><div class="df-stat-label">VUMC Endpoints Deployed</div></div>
-<div class="df-stat"><div class="df-stat-num">7+</div><div class="df-stat-label">Hospital Go-Lives</div></div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<hr class="divider"/>
+
 <!-- SKILLS -->
-<section id="skills" style="background:var(--bg);">
-<div class="container">
-<div class="section-tag">05 / Technical Skills</div>
-<h2 class="section-title">Stack &amp; tools</h2>
-<p class="section-sub">Hands-on proficiency earned in the field, the lab, and client engagements.</p>
-<div class="skills-grid">
-<div class="skill-group reveal">
-<div class="skill-group-name">Healthcare IT / MDM</div>
-<div class="skill-pills">
-<span class="skill-pill">Microsoft Intune</span><span class="skill-pill">Apple Business Manager</span>
-<span class="skill-pill">VMware Horizon VDI</span><span class="skill-pill">iOS Provisioning at Scale</span>
-<span class="skill-pill">Floor-Specific Config Profiles</span><span class="skill-pill">APN Configuration</span>
-<span class="skill-pill">Pegasus CI (CMDB)</span><span class="skill-pill">ServiceNow</span>
-<span class="skill-pill">WOW Cart Deployment</span><span class="skill-pill">HIPAA Compliance</span>
-<span class="skill-pill">Bomgar Remote Support</span><span class="skill-pill">Cisco Prime AP Mapping</span>
-<span class="skill-pill">32-Port KVM/PXE Imaging</span><span class="skill-pill">WinPE / WIM</span>
-<span class="skill-pill">Multi-Site Field Deployment</span>
-<span class="skill-pill">Specialty Clinical Software Install (Philips Holter)</span>
-</div>
-</div>
-<div class="skill-group reveal">
-<div class="skill-group-name">Networking</div>
-<div class="skill-pills">
-<span class="skill-pill">TCP/IP</span><span class="skill-pill">DNS / DHCP</span>
-<span class="skill-pill">VPN / WireGuard</span><span class="skill-pill">Nmap / Recon</span>
-<span class="skill-pill">OpenWrt</span><span class="skill-pill">GL.iNet WiFi 6</span>
-<span class="skill-pill">Tailscale Mesh</span><span class="skill-pill">AdGuard Home</span>
-<span class="skill-pill">Switch Swaps / Port Remapping</span>
-</div>
-</div>
-<div class="skill-group reveal">
-<div class="skill-group-name">Security</div>
-<div class="skill-pills">
-<span class="skill-pill">IR Fundamentals</span><span class="skill-pill">Phishing Simulation</span>
-<span class="skill-pill">MITRE ATT&amp;CK</span><span class="skill-pill">Secure Data Destruction</span>
-<span class="skill-pill">Risk Assessment</span><span class="skill-pill">Zero Trust</span>
-<span class="skill-pill">OSINT / Recon</span><span class="skill-pill">EXIF / Metadata Forensics</span>
-<span class="skill-pill">Steganography</span>
-</div>
-</div>
-<div class="skill-group reveal">
-<div class="skill-group-name">Systems &amp; Scripting</div>
-<div class="skill-pills">
-<span class="skill-pill">Windows 10/11</span><span class="skill-pill">Linux (Ubuntu/Debian)</span>
-<span class="skill-pill">Active Directory</span><span class="skill-pill">PowerShell (WPF GUIs)</span>
-<span class="skill-pill">Bash</span><span class="skill-pill">VMware</span>
-<span class="skill-pill">Docker / Portainer</span><span class="skill-pill">Kali Linux</span>
-</div>
-</div>
-<div class="skill-group reveal">
-<div class="skill-group-name">Web &amp; Dev</div>
-<div class="skill-pills">
-<span class="skill-pill">HTML / CSS / JS</span><span class="skill-pill">React / Next.js</span>
-<span class="skill-pill">Python</span><span class="skill-pill">Vercel Deploy</span>
-<span class="skill-pill">GitHub Pages</span><span class="skill-pill">Google Cloud Run</span>
-<span class="skill-pill">Canvas API / WebCrypto</span>
-</div>
-</div>
-<div class="skill-group reveal">
-<div class="skill-group-name">Home Lab</div>
-<div class="skill-pills">
-<span class="skill-pill">Dell Optiplex Cluster</span><span class="skill-pill">Jetson Orin Nano Super</span>
-<span class="skill-pill">Ollama / Open WebUI</span><span class="skill-pill">Coolify</span>
-<span class="skill-pill">ProtonVPN / WireGuard</span><span class="skill-pill">Dell Precision 5550</span>
-<span class="skill-pill">Lenovo Yoga (Kali)</span>
-</div>
-</div>
-</div>
-</div>
+<section class="alt" id="skills" aria-labelledby="skills-h">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="eyebrow">03 · Skills</div>
+      <h2 class="h2" id="skills-h">What I use, and where I use it</h2>
+      <p class="lede">Split honestly: tools I use on the job every week, and tools I've built with or run in my home lab.</p>
+    </div>
+    <div class="skills">
+      <div class="skill-col reveal">
+        <h3>On the job <span class="badge-prod">PRODUCTION</span></h3>
+        <p>Used at VUMC in a regulated clinical environment.</p>
+        <div class="skill-set"><h4>Endpoint &amp; imaging</h4><div class="skill-pills"><span>Windows 10/11</span><span>PXE / WinPE / WIM</span><span>32-port KVM imaging</span><span>AD OU placement</span><span>WOW carts</span></div></div>
+        <div class="skill-set"><h4>MDM &amp; mobile</h4><div class="skill-pills"><span>Microsoft Intune</span><span>Apple Business Manager</span><span>iOS provisioning</span><span>APN profiles</span></div></div>
+        <div class="skill-set"><h4>Support &amp; tracking</h4><div class="skill-pills"><span>Bomgar remote support</span><span>Cisco Prime AP mapping</span><span>Pegasus CI (CMDB)</span><span>VMware Horizon VDI</span><span>PowerShell</span></div></div>
+        <div class="skill-set"><h4>Environment</h4><div class="skill-pills"><span>HIPAA / PHI handling</span><span>Clinical go-lives</span><span>Switch swaps &amp; port remaps</span><span>SOP writing</span></div></div>
+      </div>
+      <div class="skill-col reveal" style="--i:1">
+        <h3>Lab &amp; projects <span class="badge-lab">HANDS-ON</span></h3>
+        <p>Built, broken, and documented on my own hardware and tools.</p>
+        <div class="skill-set"><h4>Security</h4><div class="skill-pills"><span>Phishing simulation</span><span>MITRE ATT&amp;CK</span><span>OSINT / recon</span><span>Nmap</span><span>Metadata forensics</span><span>Risk assessment</span><span>Secure data destruction</span></div></div>
+        <div class="skill-set"><h4>Systems</h4><div class="skill-pills"><span>Windows Server 2022 / AD DS lab</span><span>Linux (Ubuntu, Debian, Arch)</span><span>Kali Linux</span><span>Docker / Portainer</span><span>Ollama</span></div></div>
+        <div class="skill-set"><h4>Networking</h4><div class="skill-pills"><span>TCP/IP</span><span>DNS / DHCP</span><span>WireGuard</span><span>Tailscale</span><span>OpenWrt</span><span>AdGuard Home</span></div></div>
+        <div class="skill-set"><h4>Scripting &amp; web</h4><div class="skill-pills"><span>PowerShell WPF</span><span>Python</span><span>Bash</span><span>HTML / CSS / JS</span><span>Vercel</span><span>Google Cloud Run</span></div></div>
+      </div>
+    </div>
+  </div>
 </section>
-<hr class="divider"/>
-<!-- CERTS -->
-<section id="certs" style="background:var(--bg2);">
-<div class="container">
-<div class="section-tag">06 / Certifications</div>
-<h2 class="section-title">Credentials</h2>
-<p class="section-sub">Active certifications and what's in the pipeline.</p>
-<div class="certs-grid reveal">
-<div class="cert-card">
-<div class="cert-icon active">A+</div>
-<div><div class="cert-name">CompTIA A+</div><div class="cert-detail">Valid 2024–2027</div><div class="cert-status active">ACTIVE</div></div>
-</div>
-<div class="cert-card">
-<div class="cert-icon active">N+</div>
-<div><div class="cert-name">CompTIA Network+</div><div class="cert-detail">Passed March 2025 · Active</div><div class="cert-status active">ACTIVE</div></div>
-</div>
-<div class="cert-card">
-<div class="cert-icon progress">S+</div>
-<div><div class="cert-name">CompTIA Security+ SY0-701</div><div class="cert-detail">Actively studying · ~80% quiz avg</div><div class="cert-status progress">IN PROGRESS</div></div>
-</div>
-<div class="cert-card">
-<div class="cert-icon active">G</div>
-<div><div class="cert-name">Google IT Support Pro</div><div class="cert-detail">2024 · Tech Support · Sys Admin · Networking</div><div class="cert-status active">ACTIVE</div></div>
-</div>
-<div class="cert-card">
-<div class="cert-icon other">A</div>
-<div><div class="cert-name">CDL Class A</div><div class="cert-detail">Commercial Driver's License</div><div class="cert-status active">ACTIVE</div></div>
-</div>
-<div class="cert-card">
-<div class="cert-icon progress">W</div>
-<div><div class="cert-name">B.S. Cybersecurity</div><div class="cert-detail">Western Governors University · ~50% complete</div><div class="cert-status progress">IN PROGRESS</div></div>
-</div>
-</div>
-</div>
+
+<!-- CREDENTIALS -->
+<section id="credentials" aria-labelledby="cred-h">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="eyebrow">04 · Credentials</div>
+      <h2 class="h2" id="cred-h">Certifications &amp; education</h2>
+    </div>
+    <div class="creds">
+      <div class="cred-list reveal">
+        <div class="cred"><div class="cred-ic">A+</div><div><h4>CompTIA A+</h4><p>Valid 2024–2027</p></div><span class="pill-ok">ACTIVE</span></div>
+        <div class="cred"><div class="cred-ic">N+</div><div><h4>CompTIA Network+</h4><p>Passed March 2025</p></div><span class="pill-ok">ACTIVE</span></div>
+        <div class="cred"><div class="cred-ic">G</div><div><h4>Google IT Support Professional</h4><p>2024 · Support, sys admin, networking</p></div><span class="pill-ok">EARNED</span></div>
+        <div class="cred"><div class="cred-ic">A</div><div><h4>CDL Class A</h4><p>Commercial Driver's License</p></div><span class="pill-ok">ACTIVE</span></div>
+      </div>
+      <div class="wip reveal" style="--i:1">
+        <h3>In progress</h3>
+        <div class="wip-item">
+          <div class="wip-top"><h4>CompTIA Security+ SY0-701</h4><span>~80%</span></div>
+          <p>Practice-quiz average · exam being scheduled</p>
+          <div class="bar" role="img" aria-label="About 80 percent practice average"><i style="--w:80%"></i></div>
+        </div>
+        <div class="wip-item">
+          <div class="wip-top"><h4>B.S. Cybersecurity</h4><span>~50%</span></div>
+          <p>Western Governors University</p>
+          <div class="bar" role="img" aria-label="About 50 percent complete"><i style="--w:50%"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-<hr class="divider"/>
+
+<!-- DARK FIRE -->
+<section class="alt" id="darkfire" aria-labelledby="df-h">
+  <div class="container df">
+    <div class="reveal">
+      <div class="eyebrow">05 · Dark Fire Security</div>
+      <h2 class="df-name" id="df-h">DARK <span>FIRE</span></h2>
+      <div class="df-tag">Faith · Technology · Protection</div>
+      <p>Cybersecurity consulting for small businesses, farms, and tradespeople in Middle Tennessee. The Business Security Checkup works like a home inspection: a clear report card and a fix list, without an enterprise budget.</p>
+      <div class="df-cta">
+        <a class="btn btn-primary" href="https://darkfiresecurity.com" target="_blank" rel="noopener">Visit darkfiresecurity.com</a>
+        <a class="btn btn-ghost" href="assets/Cybersecurity Essentials for Small Businesses.pdf" download>Free small-business eBook</a>
+      </div>
+    </div>
+    <div class="tiers reveal" style="--i:1">
+      <div class="tier"><h4>The Checkup</h4><div class="price">$299</div><p>One machine, the network, and a plain-English report card.</p></div>
+      <div class="tier"><h4>The Lockdown</h4><div class="price">$899</div><p>Up to five machines plus on-site remediation.</p></div>
+      <div class="tier"><h4>The Watch</h4><div class="price">$149/mo</div><p>Quarterly re-checks and priority access.</p></div>
+      <div class="tiers-note">Also: phishing awareness training with PhishGuard, risk assessments, and policy guidance.</div>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
-<section id="contact" style="background:var(--bg);">
-<div class="container">
-<div class="section-tag">07 / Contact</div>
-<div class="contact-inner">
-<div class="reveal">
-<h2 class="contact-heading">Let's work<br/><span>together.</span></h2>
-<p class="contact-note">Open to IT roles, cybersecurity opportunities, SOC analyst positions, and consulting engagements in Nashville / Middle Tennessee — or remote with a strong security mission.</p>
-<div class="contact-links">
-<a class="contact-link" href="mailto:thechancecummings@gmail.com?subject=Interview%20Request">
-<div class="contact-link-icon">@</div>
-<div><div class="contact-link-label">Email</div><div class="contact-link-val">thechancecummings@gmail.com</div></div>
-</a>
-<a class="contact-link" href="tel:+16156931113">
-<div class="contact-link-icon">↗</div>
-<div><div class="contact-link-label">Phone</div><div class="contact-link-val">615-693-1113</div></div>
-</a>
-<a class="contact-link" href="https://github.com/jazzy216" rel="noopener" target="_blank">
-<div class="contact-link-icon">&lt;&gt;</div>
-<div><div class="contact-link-label">GitHub</div><div class="contact-link-val">github.com/jazzy216</div></div>
-</a>
-<a class="contact-link" href="https://linkedin.com/in/chance-cummings" rel="noopener" target="_blank">
-<div class="contact-link-icon">in</div>
-<div><div class="contact-link-label">LinkedIn</div><div class="contact-link-val">linkedin.com/in/chance-cummings</div></div>
-</a>
-<a class="contact-link" href="https://darkfiresecurity.com" rel="noopener" target="_blank">
-<div class="contact-link-icon">DF</div>
-<div><div class="contact-link-label">Security Brand</div><div class="contact-link-val">darkfiresecurity.com</div></div>
-</a>
-<a class="contact-link" download="" href="assets/Chance_Cummings_Resume.pdf">
-<div class="contact-link-icon">↓</div>
-<div><div class="contact-link-label">Resume</div><div class="contact-link-val">Download PDF</div></div>
-</a>
-</div>
-</div>
-<div class="reveal" style="transition-delay:.1s">
-<div class="availability-card">
-<div class="availability-header"><span class="status-dot"></span>AVAILABLE FOR OPPORTUNITIES</div>
-<div class="availability-title">Actively seeking my next role</div>
-<p class="availability-desc">Looking for SOC analyst, cybersecurity, or senior IT roles in Nashville/Middle Tennessee — or remote positions with a strong security mission.</p>
-<div style="display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.75rem;">
-<div class="avail-row"><span class="avail-key">Location</span><span class="avail-val">Nashville, TN</span></div>
-<div class="avail-row"><span class="avail-key">Current Role</span><span class="avail-val">IT Field Tech (CTG) · VUMC Refresh Team</span></div>
-<div class="avail-row"><span class="avail-key">Go-Lives</span><span class="avail-val">Neuro SD x2 · EMU · 4–5 Backfills</span></div>
-<div class="avail-row"><span class="avail-key">Certs</span><span class="avail-val">A+ · Network+</span></div>
-<div class="avail-row"><span class="avail-key">In Progress</span><span class="avail-val">Security+ SY0-701 · WGU B.S.</span></div>
-<div class="avail-row"><span class="avail-key">Tools Shipped</span><span class="avail-val">12+ security tools / platforms</span></div>
-</div>
-<a class="btn-primary" href="mailto:thechancecummings@gmail.com?subject=Interview%20Request" style="width:100%;justify-content:center;">Send Interview Request</a>
-</div>
-</div>
-</div>
-</div>
+<section id="contact" aria-labelledby="contact-h">
+  <div class="container contact">
+    <div class="reveal">
+      <div class="eyebrow">06 · Contact</div>
+      <h2 id="contact-h">Let's <span>talk.</span></h2>
+      <p class="contact-note">Open to SOC analyst, cybersecurity, and senior IT roles in Nashville and Middle Tennessee, or remote with a strong security mission.</p>
+      <div class="links">
+        <div class="link-row link-split"><span class="k">Email</span><a class="v" href="mailto:thechancecummings@gmail.com?subject=Interview%20Request">thechancecummings@gmail.com</a><button type="button" class="copy-btn" data-copy="thechancecummings@gmail.com" aria-label="Copy email address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
+        <a class="link-row" href="tel:+16156931113"><span class="k">Phone</span><span class="v">615-693-1113</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="link-row" href="https://linkedin.com/in/chance-cummings" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">in/chance-cummings</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="link-row" href="https://github.com/jazzy216" target="_blank" rel="noopener"><span class="k">GitHub</span><span class="v">github.com/jazzy216</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="link-row" href="assets/Chance_Cummings_Resume.pdf" download><span class="k">Resume</span><span class="v">Download PDF</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg></a>
+      </div>
+    </div>
+    <aside class="avail reveal" style="--i:1" aria-label="Availability">
+      <div class="avail-h"><span class="dot"></span>Available for opportunities</div>
+      <h3>Ready for the next step into security</h3>
+      <p>Currently on VUMC's Refresh Team through CTG. Looking for a role where field reliability and security curiosity both count.</p>
+      <dl>
+        <div><dt>Location</dt><dd>Nashville, TN</dd></div>
+        <div><dt>Current role</dt><dd>IT Field Tech · VUMC</dd></div>
+        <div><dt>Certs</dt><dd>A+ · Network+</dd></div>
+        <div><dt>In progress</dt><dd>Security+ · WGU B.S.</dd></div>
+        <div><dt>Open to</dt><dd>On-site, hybrid, remote</dd></div>
+      </dl>
+      <a class="btn btn-primary" href="mailto:thechancecummings@gmail.com?subject=Interview%20Request">Send an interview request</a>
+    </aside>
+  </div>
 </section>
+</main>
+
 <footer>
-<div class="footer-inner">
-<div class="footer-copy">© Chance Cummings · Nashville, TN · Built with Dark Fire · Faith · Technology · Protection</div>
-<div class="footer-links">
-<a href="https://darkfiresecurity.com" rel="noopener" target="_blank">darkfiresecurity.com</a>
-<a href="https://github.com/jazzy216" rel="noopener" target="_blank">GitHub</a>
-<a download="" href="assets/Chance_Cummings_Resume.pdf">Resume PDF</a>
-</div>
-</div>
+  <div class="container foot">
+    <div>© <span id="yr">2026</span> Chance Cummings · Nashville, TN</div>
+    <nav aria-label="Footer"><a href="https://darkfiresecurity.com" target="_blank" rel="noopener">Dark Fire Security</a><a href="https://github.com/jazzy216" target="_blank" rel="noopener">GitHub</a><a href="assets/Chance_Cummings_Resume.pdf" download>Resume</a></nav>
+  </div>
 </footer>
 
 <script>
-const root=document.documentElement, themeButton=document.querySelector('.theme-toggle');
-function applyTheme(theme){root.dataset.theme=theme;themeButton.setAttribute('aria-label',`Switch to ${theme==='dark'?'light':'dark'} theme`);themeButton.textContent=theme==='dark'?'☼':'◑';}
-try{applyTheme(localStorage.getItem('portfolio-theme')==='light'?'light':'dark')}catch{applyTheme('dark')}
-function toggleTheme(){const t=root.dataset.theme==='dark'?'light':'dark';applyTheme(t);try{localStorage.setItem('portfolio-theme',t)}catch{}}
-function toggleMenu(){const open=document.getElementById('mobileMenu').classList.toggle('open');const b=document.querySelector('.hamburger');b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close navigation':'Open navigation')}
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('mobileMenu').classList.contains('open')){toggleMenu();document.querySelector('.hamburger').focus()}});
-matchMedia('(min-width:801px)').addEventListener('change',e=>{if(e.matches&&document.getElementById('mobileMenu').classList.contains('open'))toggleMenu()});
-function spotlight(e,el){const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')}
-let filter='all';const search=document.querySelector('.project-search'),cards=[...document.querySelectorAll('.site-card')];
-function filterProjects(){let count=0;cards.forEach(c=>{const visible=(filter==='all'||c.dataset.category===filter)&&c.textContent.toLowerCase().includes(search.value.trim().toLowerCase());c.hidden=!visible;if(visible)count++});document.querySelector('.project-count').textContent=`${String(count).padStart(2,'0')} / ${String(cards.length).padStart(2,'0')} projects`;document.querySelector('.empty-state').hidden=count!==0}
-document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));filterProjects()}));search.addEventListener('input',filterProjects);filterProjects();
-const sections=[...document.querySelectorAll('section[id]')],navLinks=document.querySelectorAll('.nav-links a');let scheduled=false;
-function updateScroll(){const height=root.scrollHeight-innerHeight;document.querySelector('.scroll-progress').style.width=(height>0?scrollY/height*100:0)+'%';let current='top';sections.forEach(s=>{if(s.getBoundingClientRect().top<=160)current=s.id});navLinks.forEach(a=>{if(a.hash==='#'+current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});scheduled=false}
-addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(updateScroll)}},{passive:true});updateScroll();
-</script></body>
+(function(){
+  var root=document.documentElement,
+      reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  // Theme
+  var tb=document.querySelector('.theme-btn'),sun=tb.querySelector('.i-sun'),moon=tb.querySelector('.i-moon');
+  function paint(){var d=root.dataset.theme==='dark';sun.hidden=!d;moon.hidden=d;tb.setAttribute('aria-label','Switch to '+(d?'light':'dark')+' theme')}
+  paint();
+  tb.addEventListener('click',function(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('portfolio-theme',root.dataset.theme)}catch(e){}paint()});
+
+  // Mobile menu
+  var mb=document.querySelector('.menu-btn'),mm=document.getElementById('mobileMenu');
+  function setMenu(o){mm.classList.toggle('open',o);mb.setAttribute('aria-expanded',String(o));mb.setAttribute('aria-label',o?'Close menu':'Open menu')}
+  mb.addEventListener('click',function(){setMenu(!mm.classList.contains('open'))});
+  mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mm.classList.contains('open')){setMenu(false);mb.focus()}});
+  matchMedia('(min-width:901px)').addEventListener('change',function(e){if(e.matches)setMenu(false)});
+
+  // Reveal + counters + bars
+  function count(el){
+    var end=+el.dataset.count;if(reduce||end<2){el.textContent=end;return}
+    var t0=null,dur=1100;el.textContent='0';
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)}
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add('in');
+      if(el.dataset.count)count(el);io.unobserve(el)})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    document.querySelectorAll('.reveal,[data-count],.bar i').forEach(function(el){io.observe(el)});
+  }else{document.querySelectorAll('.reveal,.bar i').forEach(function(el){el.classList.add('in')})}
+
+  // Spotlight border on project cards
+  document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+
+  // Scroll progress, nav border, active link
+  var bar=document.querySelector('.progress'),nav=document.querySelector('.nav'),
+      secs=[].slice.call(document.querySelectorAll('main section[id]')),links=document.querySelectorAll('.nav-links a'),tick=false;
+  function onScroll(){
+    var h=root.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')';
+    nav.classList.toggle('scrolled',scrollY>8);
+    var cur='';secs.forEach(function(s){if(s.getBoundingClientRect().top<=140)cur=s.id});
+    links.forEach(function(a){if(a.hash==='#'+cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+    tick=false;
+  }
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+
+  // Toast + copy
+  var toastEl=document.querySelector('.toast'),toastT;
+  function toast(msg){toastEl.textContent=msg;toastEl.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){toastEl.classList.remove('show')},2200)}
+  function copy(text,label){
+    function done(){toast((label||'Copied')+' to clipboard')}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(done,fallback)}else{fallback()}
+    function fallback(){var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');done()}catch(e){toast(text)}document.body.removeChild(t)}
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){copy(b.dataset.copy,'Email copied')})});
+
+  // Quick jump palette (Ctrl/Cmd + K, or "/")
+  var isMac=/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent);
+  document.querySelectorAll('.k-kbd').forEach(function(k){k.textContent=isMac?'⌘K':'Ctrl K'});
+  var pal=document.getElementById('palette'),pin=pal.querySelector('input'),plist=document.getElementById('palette-list'),
+      kbtn=document.querySelector('.k-btn'),lastFocus=null,items=[],shown=[],sel=0;
+  function go(id){return function(){var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth'});history.replaceState(null,'','#'+id)}}
+  function open(url){return function(){window.open(url,'_blank','noopener')}}
+  [['top','Back to top'],['experience','Experience'],['projects','Projects'],['skills','Skills'],['credentials','Credentials'],['darkfire','Dark Fire Security'],['contact','Contact']]
+    .forEach(function(s,i){items.push({g:'Sections',l:s[1],ic:'#',hint:'0'+i,k:'go section '+s[0],run:go(s[0])})});
+  items.push(
+    {g:'Actions',l:'Download resume (PDF)',ic:'↓',k:'cv pdf resume download',run:function(){var a=document.createElement('a');a.href='assets/Chance_Cummings_Resume.pdf';a.download='';document.body.appendChild(a);a.click();a.remove()}},
+    {g:'Actions',l:'Copy email address',ic:'@',k:'copy email contact mail',run:function(){copy('thechancecummings@gmail.com','Email copied')}},
+    {g:'Actions',l:'Send an interview request',ic:'✉',k:'email hire interview contact',run:function(){location.href='mailto:thechancecummings@gmail.com?subject=Interview%20Request'}},
+    {g:'Actions',l:'Switch light / dark theme',ic:'◐',k:'theme dark light mode',run:function(){tb.click()}},
+    {g:'Actions',l:'Open LinkedIn',ic:'in',k:'linkedin social',run:open('https://linkedin.com/in/chance-cummings')},
+    {g:'Actions',l:'Open GitHub',ic:'<>',k:'github code repos',run:open('https://github.com/jazzy216')}
+  );
+  var seen={};
+  document.querySelectorAll('.card').forEach(function(c){var h=c.querySelector('h3'),url=c.getAttribute('href')||c.dataset.ping,cat=c.querySelector('.card-cat');
+    if(h&&url&&!seen[url+h.textContent]){seen[url+h.textContent]=1;items.push({g:'Projects',l:h.textContent,ic:'↗',hint:cat?cat.textContent.toLowerCase():'',k:'project tool '+(cat?cat.textContent:''),run:open(url)})}});
+  document.querySelectorAll('.tool-row').forEach(function(r){var h=r.querySelector('h4'),a=r.querySelector('a');
+    if(h&&a)items.push({g:'Projects',l:h.firstChild.textContent.trim(),ic:'↗',hint:'toolkit',k:'project tool '+h.textContent,run:open(a.href)})});
+
+  function render(){
+    var q=pin.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    shown=items.filter(function(it){var hay=(it.l+' '+it.k+' '+(it.hint||'')).toLowerCase();return q.every(function(w){return hay.indexOf(w)>-1})});
+    if(sel>=shown.length)sel=0;
+    plist.innerHTML='';
+    if(!shown.length){plist.innerHTML='<li class="p-empty">No matches. Try "resume", "phish", or "contact".</li>';pin.removeAttribute('aria-activedescendant');return}
+    var g='';
+    shown.forEach(function(it,i){
+      if(it.g!==g){g=it.g;var gh=document.createElement('li');gh.className='p-group';gh.setAttribute('role','presentation');gh.textContent=g;plist.appendChild(gh)}
+      var li=document.createElement('li');li.className='p-item';li.id='p-'+i;li.setAttribute('role','option');li.setAttribute('aria-selected',String(i===sel));
+      var ic=document.createElement('span');ic.className='p-ic';ic.textContent=it.ic;
+      var lb=document.createElement('span');lb.textContent=it.l;
+      li.appendChild(ic);li.appendChild(lb);
+      if(it.hint){var h=document.createElement('span');h.className='p-hint';h.textContent=it.hint;li.appendChild(h)}
+      li.addEventListener('mousemove',function(){if(sel!==i){sel=i;mark()}});
+      li.addEventListener('click',function(){run(i)});
+      plist.appendChild(li);
+    });
+    mark();
+  }
+  function mark(){plist.querySelectorAll('.p-item').forEach(function(li){var on=li.id==='p-'+sel;li.setAttribute('aria-selected',String(on));if(on){pin.setAttribute('aria-activedescendant',li.id);li.scrollIntoView({block:'nearest'})}})}
+  function openPal(){if(!pal.hidden)return;lastFocus=document.activeElement;pal.hidden=false;document.body.style.overflow='hidden';pin.value='';sel=0;render();setTimeout(function(){pin.focus()},10)}
+  function closePal(){if(pal.hidden)return;pal.hidden=true;document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+  function run(i){var it=shown[i];if(!it)return;closePal();setTimeout(it.run,30)}
+  kbtn.addEventListener('click',openPal);
+  pal.querySelector('[data-close]').addEventListener('click',closePal);
+  pin.addEventListener('input',function(){sel=0;render()});
+  pin.addEventListener('keydown',function(e){
+    if(e.key==='ArrowDown'){e.preventDefault();if(shown.length){sel=(sel+1)%shown.length;mark()}}
+    else if(e.key==='ArrowUp'){e.preventDefault();if(shown.length){sel=(sel-1+shown.length)%shown.length;mark()}}
+    else if(e.key==='Enter'){e.preventDefault();run(sel)}
+    else if(e.key==='Tab'){e.preventDefault()}
+  });
+  document.addEventListener('keydown',function(e){
+    var typing=/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||''))||e.target.isContentEditable;
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.hidden?openPal():closePal()}
+    else if(e.key==='/'&&!typing&&pal.hidden){e.preventDefault();openPal()}
+    else if(e.key==='Escape'&&!pal.hidden){closePal()}
+  });
+
+  // Interactive phishing demo
+  var ph=document.getElementById('phish');
+  if(ph){
+    var tells=[].slice.call(ph.querySelectorAll('.tell')),score=ph.querySelector('.mock-score b'),why=ph.querySelector('.mock-why'),meter=ph.querySelector('.mock-meter i'),found=0,intro=why.textContent;
+    tells.forEach(function(t){t.addEventListener('click',function(){
+      if(t.classList.contains('found')){why.innerHTML='';why.textContent=t.dataset.why;return}
+      t.classList.add('found');found++;score.textContent=found;meter.style.transform='scaleX('+(found/tells.length)+')';
+      why.innerHTML='<strong>Tell '+found+':</strong> ';why.appendChild(document.createTextNode(t.dataset.why));
+      if(found===tells.length){ph.classList.add('done');setTimeout(function(){why.innerHTML='<strong>All 4 found.</strong> Slow down, check the sender, and inspect the link before you click. The full trainer has 12+ scenarios like this.'},1600)}
+    })});
+    ph.querySelector('.mock-reset').addEventListener('click',function(){tells.forEach(function(t){t.classList.remove('found')});found=0;score.textContent='0';meter.style.transform='scaleX(0)';why.textContent=intro;ph.classList.remove('done')});
+  }
+
+  // Live status: time a request to each deployed project once the section is on screen
+  var projects=document.getElementById('projects'),pinged=false;
+  function ping(){
+    if(pinged||!window.fetch||!window.AbortController)return;pinged=true;
+    document.querySelectorAll('.card .live').forEach(function(badge){
+      var card=badge.closest('.card'),url=card.getAttribute('href')||card.dataset.ping;if(!url)return;
+      badge.dataset.state='checking';badge.textContent='Checking';
+      var ctl=new AbortController(),to=setTimeout(function(){ctl.abort()},8000),t0=performance.now();
+      fetch(url,{mode:'no-cors',cache:'no-store',signal:ctl.signal}).then(function(){
+        var ms=Math.round(performance.now()-t0);badge.dataset.state=ms>2500?'slow':'up';badge.textContent='Online · '+ms+'ms';badge.title='Response time measured from your browser just now';
+      },function(){badge.removeAttribute('data-state');badge.textContent='Live'}).finally(function(){clearTimeout(to)});
+    });
+  }
+  if(projects&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){ping();o.disconnect()}},{rootMargin:'200px 0px'}).observe(projects)}
+
+  // Hero grid spotlight that follows the cursor (mouse/trackpad only)
+  var hero=document.querySelector('.hero');
+  if(hero&&!reduce&&matchMedia('(pointer:fine)').matches){
+    var hraf=0,hx=0,hy=0;
+    hero.addEventListener('pointerenter',function(){hero.classList.add('lit')});
+    hero.addEventListener('pointerleave',function(){hero.classList.remove('lit')});
+    hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hx=e.clientX-r.left;hy=e.clientY-r.top;
+      if(!hraf)hraf=requestAnimationFrame(function(){hero.style.setProperty('--hx',hx+'px');hero.style.setProperty('--hy',hy+'px');hraf=0})});
+  }
+
+  // Section labels decode in when they scroll into view
+  if(!reduce&&'IntersectionObserver' in window){
+    var glyphs='ABCDEFGHJKLMNPQRSTUVWXYZ0123456789/#_';
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;so.unobserve(e.target);scramble(e.target)})},{threshold:.6});
+    document.querySelectorAll('.eyebrow').forEach(function(el){el.dataset.text=el.textContent;el.setAttribute('aria-label',el.textContent);so.observe(el)});
+    function scramble(el){
+      var txt=el.dataset.text,t0=null,dur=650;
+      function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1),n=Math.floor(p*txt.length),out='';
+        for(var i=0;i<txt.length;i++){var ch=txt[i];out+=(i<n||/[\s·.]/.test(ch))?ch:glyphs[(Math.random()*glyphs.length)|0]}
+        el.textContent=out;if(p<1)requestAnimationFrame(f);else el.textContent=txt}
+      requestAnimationFrame(f);
+    }
+  }
+})();
+</script>
+</body>
 </html>
