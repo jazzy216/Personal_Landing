@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
 <title>Chance Cummings | IT Field Technician &amp; Cybersecurity</title>
-<meta name="description" content="IT Field Service Technician (CTG) at Vanderbilt University Medical Center. 100+ clinical endpoints deployed, 7+ hospital go-lives. CompTIA A+ and Network+, Security+ in progress. Founder of Dark Fire Security. Nashville, TN.">
+<meta name="description" content="IT Field Service Technician (CTG) at Vanderbilt University Medical Center, covering VUMC clinics statewide across Tennessee. 200+ devices imaged and provisioned, 100+ clinical workstations deployed, 7+ hospital go-lives. CompTIA Security+, Network+, and A+ certified. Founder of Dark Fire Security. Nashville, TN.">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Chance Cummings | IT Field Technician &amp; Cybersecurity">
 <meta property="og:description" content="Healthcare enterprise IT at VUMC, 12+ security tools shipped, moving into cyber defense. Nashville, TN.">
@@ -132,11 +132,11 @@ section{padding:104px 0}
 
 /* PROOF STRIP */
 .proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}
-.proof-grid{display:grid;grid-template-columns:repeat(5,1fr)}
+.proof-grid{display:grid;grid-template-columns:repeat(6,1fr)}
 .proof-item{padding:30px 24px;border-right:1px solid var(--line)}
 .proof-item:first-child{padding-left:0}
 .proof-item:last-child{border-right:0}
-.proof-num{font-size:40px;font-weight:600;letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
+.proof-num{font-size:38px;white-space:nowrap;font-weight:600;letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
 .proof-num em{font-style:normal;color:var(--accent)}
 .proof-label{margin-top:10px;font-size:14px;color:var(--text-2);line-height:1.4}
 
@@ -265,7 +265,7 @@ section{padding:104px 0}
 
 /* CREDENTIALS */
 .creds{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px}
-.cred-list{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--bg)}
+.cred-list{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--bg);overflow:hidden}
 .cred{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
 .cred:last-child{border:0}
 .cred-ic{width:48px;height:48px;border-radius:11px;display:grid;place-items:center;font:500 15px var(--mono);border:1px solid var(--line);background:var(--bg-2);color:var(--ok)}
@@ -284,6 +284,9 @@ section{padding:104px 0}
 .bar i{display:block;height:100%;width:var(--w);border-radius:inherit;background:var(--accent);transform-origin:0 50%;transform:scaleX(1);transition:transform 1.2s var(--ease)}
 .js .bar i:not(.in){transform:scaleX(0)}
 
+.cred-new{background:linear-gradient(90deg,var(--accent-soft),transparent 70%)}
+.cred-new .cred-ic{border-color:var(--accent-line);color:var(--accent);background:var(--bg)}
+.new-tag{display:inline-block;vertical-align:2px;margin-left:6px;font:500 11px var(--mono);letter-spacing:.06em;padding:2px 7px;border-radius:5px;background:var(--accent);color:var(--on-accent)}
 /* CONTACT */
 .contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:start}
 .contact h2{font-size:clamp(44px,6vw,72px);font-weight:600;letter-spacing:-.055em;line-height:1}
@@ -390,7 +393,7 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
   .proof-grid{grid-template-columns:1fr 1fr}
   .proof-item{padding:22px 16px!important;border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
   .proof-item:nth-child(2n){border-right:0!important}
-  .proof-item:last-child{grid-column:span 2;border-bottom:0!important;border-right:0!important}
+  .proof-item:nth-last-child(-n+2){border-bottom:0!important}
   .proof-num{font-size:32px}
   .stories,.groups,.skills,.tool-list,.card-feature{grid-template-columns:1fr}
   .story:first-child{grid-row:auto}
@@ -488,8 +491,8 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
     <div>
       <div class="status reveal"><span class="dot"></span>Open to SOC, security &amp; senior IT roles · Nashville, TN</div>
       <h1 class="reveal" id="hero-name" style="--i:1">Chance<br><span>Cummings</span></h1>
-      <p class="hero-pitch reveal" style="--i:2">I keep a hospital's clinical endpoints running, and I build tools that help protect small businesses.</p>
-      <p class="hero-sub reveal" style="--i:3"><strong>IT Field Service Technician</strong> on the Refresh Team at <strong>Vanderbilt University Medical Center</strong> (CTG contract). CompTIA A+ and Network+, Security+ in progress. Next step: cyber defense.</p>
+      <p class="hero-pitch reveal" style="--i:2">I keep clinical endpoints running for Vanderbilt clinics across Tennessee, and I build tools that help protect small businesses.</p>
+      <p class="hero-sub reveal" style="--i:3"><strong>IT Field Service Technician</strong> on the Refresh Team at <strong>Vanderbilt University Medical Center</strong> (CTG contract), covering VUMC clinics statewide. <strong>CompTIA Security+</strong>, Network+, and A+ certified. Next step: cyber defense.</p>
       <div class="hero-cta reveal" style="--i:4">
         <a class="btn btn-primary" href="assets/Chance_Cummings_Resume.pdf" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download resume</a>
@@ -503,9 +506,9 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
       <div class="snap-head"><span>At a glance</span><span><span class="dot"></span>Available</span></div>
       <dl class="snap-rows">
         <div class="snap-row"><dt>Now</dt><dd>IT Field Service Tech, VUMC<small>CTG contract · since March 2026</small></dd></div>
-        <div class="snap-row"><dt>Sites</dt><dd>Nashville · Clarksville · Tullahoma</dd></div>
+        <div class="snap-row"><dt>Coverage</dt><dd>Statewide, all VUMC clinics in TN<small>Nashville, Franklin, Smyrna, Spring Hill, Columbia, Tullahoma, Clarksville and more</small></dd></div>
         <div class="snap-row"><dt>Work</dt><dd>Imaging, deployment, Intune/ABM, go-lives<small>HIPAA-regulated clinical floors</small></dd></div>
-        <div class="snap-row"><dt>Certs</dt><dd><span class="pill-ok">A+</span><span class="pill-ok">Network+</span><span class="pill-ok">Google IT</span><span class="pill-wip">Security+ in progress</span></dd></div>
+        <div class="snap-row"><dt>Certs</dt><dd><span class="pill-ok">Security+</span><span class="pill-ok">Network+</span><span class="pill-ok">A+</span><span class="pill-ok">Google IT</span></dd></div>
         <div class="snap-row"><dt>School</dt><dd>B.S. Cybersecurity, WGU<small>About 50% complete</small></dd></div>
         <div class="snap-row"><dt>Also</dt><dd>Founder, Dark Fire Security<small>12+ security tools shipped</small></dd></div>
       </dl>
@@ -520,11 +523,12 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
 <!-- PROOF -->
 <div class="proof" aria-label="Highlights">
   <div class="container proof-grid">
-    <div class="proof-item reveal"><div class="proof-num"><span data-count="100">100</span><em>+</em></div><div class="proof-label">Clinical workstations &amp; WOW carts deployed</div></div>
-    <div class="proof-item reveal" style="--i:1"><div class="proof-num"><span data-count="7">7</span><em>+</em></div><div class="proof-label">Hospital unit go-lives supported</div></div>
-    <div class="proof-item reveal" style="--i:2"><div class="proof-num"><span data-count="32">32</span><em>+</em></div><div class="proof-label">iOS devices provisioned via Intune &amp; ABM</div></div>
-    <div class="proof-item reveal" style="--i:3"><div class="proof-num"><span data-count="3">3</span></div><div class="proof-label">Hospital sites covered in the field</div></div>
-    <div class="proof-item reveal" style="--i:4"><div class="proof-num"><span data-count="12">12</span><em>+</em></div><div class="proof-label">Security tools &amp; platforms shipped</div></div>
+    <div class="proof-item reveal"><div class="proof-num"><span data-count="200">200</span><em>+</em></div><div class="proof-label">Devices imaged &amp; provisioned, fully documented</div></div>
+    <div class="proof-item reveal" style="--i:1"><div class="proof-num"><span data-count="100">100</span><em>+</em></div><div class="proof-label">Clinical workstations deployed</div></div>
+    <div class="proof-item reveal" style="--i:2"><div class="proof-num"><span data-count="100">100</span><em>+</em></div><div class="proof-label">Document scanners deployed</div></div>
+    <div class="proof-item reveal" style="--i:3"><div class="proof-num"><span data-count="40">40</span><em>+</em></div><div class="proof-label">Administrative workstations deployed</div></div>
+    <div class="proof-item reveal" style="--i:4"><div class="proof-num"><span data-count="7">7</span><em>+</em></div><div class="proof-label">Hospital unit go-lives supported</div></div>
+    <div class="proof-item reveal" style="--i:5"><div class="proof-num"><span data-count="1200">1,200</span><em> mi</em></div><div class="proof-label">Driven in two weeks covering clinics statewide</div></div>
   </div>
 </div>
 
@@ -537,7 +541,7 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
       <p class="lede">I came to IT from trucking, landscaping, and farm work. That background shows up as showing up: finishing the job, talking to the people on the floor, and writing down what I learned.</p>
     </div>
     <div class="why-list">
-      <div class="why-item reveal"><div class="why-num">01</div><div><h3>Calm on clinical floors</h3><p>Go-lives, backfills, and swaps on units with active patients, including a pediatric heart unit and an epilepsy monitoring reading room. I plan around clinical work, not the other way around.</p></div></div>
+      <div class="why-item reveal"><div class="why-num">01</div><div><h3>Calm on clinical floors, anywhere in the state</h3><p>Go-lives, backfills, and swaps on units with active patients, including a pediatric heart unit and an epilepsy monitoring reading room. I cover VUMC clinics statewide, 1,200 miles in one two-week stretch, and plan around clinical work, not the other way around.</p></div></div>
       <div class="why-item reveal" style="--i:1"><div class="why-num">02</div><div><h3>I find what the ticket didn't say</h3><p>Located carts no ticket described, a laptop offline since 2024, and closed a multi-site visit six other technicians hadn't finished, by walking floors and asking the people who use the equipment.</p></div></div>
       <div class="why-item reveal" style="--i:2"><div class="why-num">03</div><div><h3>Security-minded, and I build things</h3><p>Phishing trainers, header analyzers, OSINT and DFIR utilities, a PowerShell assessment kit, and an Active Directory home lab. Hands-on practice behind the certifications.</p></div></div>
     </div>
@@ -556,17 +560,17 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
     <article class="job">
       <div class="job-meta reveal">
         <div class="job-dates">Mar 2026 – Present</div>
-        <div class="job-loc">Nashville · Clarksville · Tullahoma, TN</div>
+        <div class="job-loc">Statewide, Tennessee</div>
         <span class="job-tag">Current role</span>
       </div>
       <div>
         <div class="reveal">
           <h3>IT Field Service Technician, Refresh Team</h3>
           <div class="job-co">Vanderbilt University Medical Center</div>
-          <div class="job-ctx">CTG contract · Healthcare enterprise IT · HIPAA environment · Multi-site</div>
+          <div class="job-ctx">CTG contract · Healthcare enterprise IT · HIPAA environment · Statewide coverage of all VUMC clinics</div>
         </div>
         <div class="golives reveal" aria-label="Go-lives and scope">
-          <span>Neuro Step Down ×2</span><span>EMU Reading Room</span><span>4–5 backfill go-lives</span><span>32-port PXE imaging</span><span>Intune + Apple Business Manager</span>
+          <span>200+ devices imaged</span><span>100+ document scanners</span><span>Neuro Step Down ×2</span><span>EMU Reading Room</span><span>4–5 backfill go-lives</span><span>32-port PXE imaging</span><span>Intune + Apple Business Manager</span>
         </div>
 
         <div class="stories">
@@ -594,9 +598,9 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
           <div class="group reveal">
             <h5>Imaging &amp; deployment</h5>
             <ul class="bullets">
-              <li>Provisioned and deployed <strong>100+ clinical workstations and WOW carts</strong> across multiple floors, from imaging to floor-ready.</li>
+              <li>Imaged and provisioned <strong>200+ devices</strong>, then deployed <strong>100+ clinical workstations</strong>, <strong>40–50 administrative workstations</strong>, and <strong>100+ document scanners</strong>, from imaging to floor-ready.</li>
               <li>Ran <strong>32-port KVM/PXE imaging</strong> (WinPE + WIM, manual OS and OU selection, no SCCM) and performed a live <strong>network switch swap and port remap</strong> during a full-day refresh.</li>
-              <li>Wiped, reimaged, and redeployed Windows machines and WOW carts across <strong>Nashville, Clarksville, and Tullahoma</strong>.</li>
+              <li>Covers device refreshes at <strong>VUMC clinics statewide</strong>, including Nashville, Franklin, Smyrna, Spring Hill, Columbia, Tullahoma, and Clarksville; wiped, reimaged, and redeployed Windows machines and WOW carts on site.</li>
             </ul>
           </div>
           <div class="group reveal" style="--i:1">
@@ -618,7 +622,8 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
           <div class="group reveal" style="--i:1">
             <h5>Documentation &amp; security</h5>
             <ul class="bullets">
-              <li>Authored <strong>SOP-ITS-001</strong>, an iOS MDM provisioning runbook; became the team's go-to for MDM workflows after a senior technician left.</li>
+              <li>Authored <strong>the majority of the team's new SOP</strong>, plus <strong>SOP-ITS-001</strong>, an iOS MDM provisioning runbook; became the team's go-to for MDM workflows after a senior technician left.</li>
+              <li>Completes <strong>all required documentation and asset management</strong> for every device deployed.</li>
               <li>Used <strong>PowerShell</strong> to locate IPs on restricted machines and documented how GPO and Intune compliance correctly blocked privilege escalation.</li>
               <li>Keeps <strong>Pegasus CI</strong> and the team tracker current after every swap; troubleshoots <strong>VMware Horizon VDI</strong> sessions; follows HIPAA/PHI device handling throughout.</li>
             </ul>
@@ -814,6 +819,7 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
     </div>
     <div class="creds">
       <div class="cred-list reveal">
+        <div class="cred cred-new"><div class="cred-ic">S+</div><div><h4>CompTIA Security+ <span class="new-tag">NEW</span></h4><p>SY0-701 · Passed October 2026 · Meets DoD 8140 IAT Level II baseline</p></div><span class="pill-ok">ACTIVE</span></div>
         <div class="cred"><div class="cred-ic">A+</div><div><h4>CompTIA A+</h4><p>Valid 2024–2027</p></div><span class="pill-ok">ACTIVE</span></div>
         <div class="cred"><div class="cred-ic">N+</div><div><h4>CompTIA Network+</h4><p>Passed March 2025</p></div><span class="pill-ok">ACTIVE</span></div>
         <div class="cred"><div class="cred-ic">G</div><div><h4>Google IT Support Professional</h4><p>2024 · Support, sys admin, networking</p></div><span class="pill-ok">EARNED</span></div>
@@ -822,14 +828,13 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
       <div class="wip reveal" style="--i:1">
         <h3>In progress</h3>
         <div class="wip-item">
-          <div class="wip-top"><h4>CompTIA Security+ SY0-701</h4><span>~80%</span></div>
-          <p>Practice-quiz average · exam being scheduled</p>
-          <div class="bar" role="img" aria-label="About 80 percent practice average"><i style="--w:80%"></i></div>
-        </div>
-        <div class="wip-item">
           <div class="wip-top"><h4>B.S. Cybersecurity</h4><span>~50%</span></div>
           <p>Western Governors University</p>
           <div class="bar" role="img" aria-label="About 50 percent complete"><i style="--w:50%"></i></div>
+        </div>
+        <div class="wip-item">
+          <div class="wip-top"><h4>ITIL 4 Foundation</h4><span>Next up</span></div>
+          <p>IT service management, alongside TryHackMe SOC practice</p>
         </div>
       </div>
     </div>
@@ -880,8 +885,9 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
       <dl>
         <div><dt>Location</dt><dd>Nashville, TN</dd></div>
         <div><dt>Current role</dt><dd>IT Field Tech · VUMC</dd></div>
-        <div><dt>Certs</dt><dd>A+ · Network+</dd></div>
-        <div><dt>In progress</dt><dd>Security+ · WGU B.S.</dd></div>
+        <div><dt>Coverage</dt><dd>Statewide, TN</dd></div>
+        <div><dt>Certs</dt><dd>Security+ · Network+ · A+</dd></div>
+        <div><dt>In progress</dt><dd>WGU B.S. Cybersecurity</dd></div>
         <div><dt>Open to</dt><dd>On-site, hybrid, remote</dd></div>
       </dl>
       <a class="btn btn-primary" href="mailto:thechancecummings@gmail.com?subject=Interview%20Request">Send an interview request</a>
@@ -919,9 +925,9 @@ kbd{font:500 11.5px var(--mono);padding:2px 6px;border-radius:5px;border:1px sol
 
   // Reveal + counters + bars
   function count(el){
-    var end=+el.dataset.count;if(reduce||end<2){el.textContent=end;return}
+    var end=+el.dataset.count;if(reduce||end<2){el.textContent=end.toLocaleString('en-US');return}
     var t0=null,dur=1100;el.textContent='0';
-    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)}
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(step)}
     requestAnimationFrame(step);
   }
   if('IntersectionObserver' in window){
